@@ -18,6 +18,5 @@
 | 12 | [Kali Linux 安装 CRI-O 指南](https://www.quzuo.net/document/Pa8rHwTyEHzy) | [https://www.quzuo.net/document/Pa8rHwTyEHzy](https://www.quzuo.net/document/Pa8rHwTyEHzy) |
 | 13 | [Rocky Linux 9 安装 CRI-O 指南](https://www.quzuo.net/document/yS6dcCIhOskW) | [https://www.quzuo.net/document/yS6dcCIhOskW](https://www.quzuo.net/document/yS6dcCIhOskW) |
 | 14 | [Ubuntu 22.04 安装 CRI-O 指南](https://www.quzuo.net/document/7Cs9dBb9dzcG) | [https://www.quzuo.net/document/7Cs9dBb9dzcG](https://www.quzuo.net/document/7Cs9dBb9dzcG) |
-| 15 | [Ubuntu 22.04 安装 CRI-O 指南](https://www.quzuo.net/document/iAEETtyz0v7U) | [https://www.quzuo.net/document/iAEETtyz0v7U](https://www.quzuo.net/document/iAEETtyz0v7U) |
 
 [← 返回文档总览](../README.md)

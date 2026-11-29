@@ -9,8 +9,6 @@
 | 3 | [Apache Commons Codec 快速入门与集成示例](https://www.quzuo.net/document/p5TzQmeyrRf2) | [https://www.quzuo.net/document/p5TzQmeyrRf2](https://www.quzuo.net/document/p5TzQmeyrRf2) |
 | 4 | [Apache Commons Codec 配置参数详解](https://www.quzuo.net/document/gKHnsu1A10Kj) | [https://www.quzuo.net/document/gKHnsu1A10Kj](https://www.quzuo.net/document/gKHnsu1A10Kj) |
 | 5 | [CentOS 8 安装 Apache Commons Codec 指南](https://www.quzuo.net/document/IzUZx9Y6IWpL) | [https://www.quzuo.net/document/IzUZx9Y6IWpL](https://www.quzuo.net/document/IzUZx9Y6IWpL) |
-| 6 | [CentOS 8 安装 Apache Commons Codec 指南](https://www.quzuo.net/document/54tvdpLasopX) | [https://www.quzuo.net/document/54tvdpLasopX](https://www.quzuo.net/document/54tvdpLasopX) |
-| 7 | [Ubuntu 22.04 安装 Apache Commons Codec 指南](https://www.quzuo.net/document/bUmojv2Flr5e) | [https://www.quzuo.net/document/bUmojv2Flr5e](https://www.quzuo.net/document/bUmojv2Flr5e) |
-| 8 | [Ubuntu 22.04 安装 Apache Commons Codec 指南](https://www.quzuo.net/document/sy6ewO2RVVsC) | [https://www.quzuo.net/document/sy6ewO2RVVsC](https://www.quzuo.net/document/sy6ewO2RVVsC) |
+| 6 | [Ubuntu 22.04 安装 Apache Commons Codec 指南](https://www.quzuo.net/document/bUmojv2Flr5e) | [https://www.quzuo.net/document/bUmojv2Flr5e](https://www.quzuo.net/document/bUmojv2Flr5e) |
 
 [← 返回文档总览](../README.md)

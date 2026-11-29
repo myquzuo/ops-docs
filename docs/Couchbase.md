@@ -10,6 +10,8 @@
 | 4 | [Couchbase Server 8.0 命令与运维指南](https://www.quzuo.net/document/UdbMTX8xoLL5) | [https://www.quzuo.net/document/UdbMTX8xoLL5](https://www.quzuo.net/document/UdbMTX8xoLL5) |
 | 5 | [Couchbase Server 8.0 多节点集群部署指南](https://www.quzuo.net/document/fOE56fLF5jOR) | [https://www.quzuo.net/document/fOE56fLF5jOR](https://www.quzuo.net/document/fOE56fLF5jOR) |
 | 6 | [Couchbase Server 8.0 配置详解](https://www.quzuo.net/document/ic1leBIWZ6Pi) | [https://www.quzuo.net/document/ic1leBIWZ6Pi](https://www.quzuo.net/document/ic1leBIWZ6Pi) |
-| 7 | [Ubuntu 22.04 安装 Couchbase Server 8.0 指南](https://www.quzuo.net/document/rNKxhuZ0On1h) | [https://www.quzuo.net/document/rNKxhuZ0On1h](https://www.quzuo.net/document/rNKxhuZ0On1h) |
+| 7 | [Couchbase vs MongoDB 选型对比](https://www.quzuo.net/document/mlh8Tp3a9o6O) | [https://www.quzuo.net/document/mlh8Tp3a9o6O](https://www.quzuo.net/document/mlh8Tp3a9o6O) |
+| 8 | [Couchbase 版本路线图与许可模式解读（Enterprise / Community）](https://www.quzuo.net/document/rSuTGw3ssfpT) | [https://www.quzuo.net/document/rSuTGw3ssfpT](https://www.quzuo.net/document/rSuTGw3ssfpT) |
+| 9 | [Ubuntu 22.04 安装 Couchbase Server 8.0 指南](https://www.quzuo.net/document/rNKxhuZ0On1h) | [https://www.quzuo.net/document/rNKxhuZ0On1h](https://www.quzuo.net/document/rNKxhuZ0On1h) |
 
 [← 返回文档总览](../README.md)

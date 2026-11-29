@@ -132,17 +132,16 @@
 | 126 | [Weaviate 认证与授权配置实战（API key / OIDC）](https://www.quzuo.net/document/zwr7OlAv48Cv) | [https://www.quzuo.net/document/zwr7OlAv48Cv](https://www.quzuo.net/document/zwr7OlAv48Cv) |
 | 127 | [Weaviate 读一致性级别与副本陈旧读实测](https://www.quzuo.net/document/plhO4ZI0zSvl) | [https://www.quzuo.net/document/plhO4ZI0zSvl](https://www.quzuo.net/document/plhO4ZI0zSvl) |
 | 128 | [Weaviate 距离度量与向量归一化实战](https://www.quzuo.net/document/OLj83UfWfjHr) | [https://www.quzuo.net/document/OLj83UfWfjHr](https://www.quzuo.net/document/OLj83UfWfjHr) |
-| 129 | [Weaviate 距离度量与向量归一化实战](https://www.quzuo.net/document/LWlWthkiY762) | [https://www.quzuo.net/document/LWlWthkiY762](https://www.quzuo.net/document/LWlWthkiY762) |
-| 130 | [Weaviate 跨集群迁移实战（导出／导入与流式迁移）](https://www.quzuo.net/document/KRA1w7UX877H) | [https://www.quzuo.net/document/KRA1w7UX877H](https://www.quzuo.net/document/KRA1w7UX877H) |
-| 131 | [Weaviate 过滤检索（where filter）性能优化实战](https://www.quzuo.net/document/MijUneAYKtCK) | [https://www.quzuo.net/document/MijUneAYKtCK](https://www.quzuo.net/document/MijUneAYKtCK) |
-| 132 | [Weaviate 过滤策略详解（filterStrategy：acorn／sweeping／pathseer）](https://www.quzuo.net/document/bUHChZxzvygl) | [https://www.quzuo.net/document/bUHChZxzvygl](https://www.quzuo.net/document/bUHChZxzvygl) |
-| 133 | [Weaviate 远程推理接入实战（text2vec-openai 等云端向量模型）](https://www.quzuo.net/document/TkteVina1ndH) | [https://www.quzuo.net/document/TkteVina1ndH](https://www.quzuo.net/document/TkteVina1ndH) |
-| 134 | [Weaviate 配置参数与环境变量详解](https://www.quzuo.net/document/SI4fcbmhBnhM) | [https://www.quzuo.net/document/SI4fcbmhBnhM](https://www.quzuo.net/document/SI4fcbmhBnhM) |
-| 135 | [Weaviate 长文本截断与向量化上限实测](https://www.quzuo.net/document/Hc9gq25MV3CQ) | [https://www.quzuo.net/document/Hc9gq25MV3CQ](https://www.quzuo.net/document/Hc9gq25MV3CQ) |
-| 136 | [Weaviate 集合 Schema 在线变更与迁移矩阵实战](https://www.quzuo.net/document/7QU5TXms6Y7J) | [https://www.quzuo.net/document/7QU5TXms6Y7J](https://www.quzuo.net/document/7QU5TXms6Y7J) |
-| 137 | [Weaviate 集合级权限管控实战（社区版能力边界与反向代理 RBAC）](https://www.quzuo.net/document/GlIYMVe0FiF4) | [https://www.quzuo.net/document/GlIYMVe0FiF4](https://www.quzuo.net/document/GlIYMVe0FiF4) |
-| 138 | [Weaviate 集群 TLS 证书轮换与 mTLS 运维实战](https://www.quzuo.net/document/0eyQsGvFEtZ6) | [https://www.quzuo.net/document/0eyQsGvFEtZ6](https://www.quzuo.net/document/0eyQsGvFEtZ6) |
-| 139 | [Weaviate 集群水平扩容与缩容演练实战](https://www.quzuo.net/document/wqNns3NYqqZy) | [https://www.quzuo.net/document/wqNns3NYqqZy](https://www.quzuo.net/document/wqNns3NYqqZy) |
-| 140 | [Weaviate 集群节点掉线与数据不一致排查实战](https://www.quzuo.net/document/p7nVXy2BKOVB) | [https://www.quzuo.net/document/p7nVXy2BKOVB](https://www.quzuo.net/document/p7nVXy2BKOVB) |
+| 129 | [Weaviate 跨集群迁移实战（导出／导入与流式迁移）](https://www.quzuo.net/document/KRA1w7UX877H) | [https://www.quzuo.net/document/KRA1w7UX877H](https://www.quzuo.net/document/KRA1w7UX877H) |
+| 130 | [Weaviate 过滤检索（where filter）性能优化实战](https://www.quzuo.net/document/MijUneAYKtCK) | [https://www.quzuo.net/document/MijUneAYKtCK](https://www.quzuo.net/document/MijUneAYKtCK) |
+| 131 | [Weaviate 过滤策略详解（filterStrategy：acorn／sweeping／pathseer）](https://www.quzuo.net/document/bUHChZxzvygl) | [https://www.quzuo.net/document/bUHChZxzvygl](https://www.quzuo.net/document/bUHChZxzvygl) |
+| 132 | [Weaviate 远程推理接入实战（text2vec-openai 等云端向量模型）](https://www.quzuo.net/document/TkteVina1ndH) | [https://www.quzuo.net/document/TkteVina1ndH](https://www.quzuo.net/document/TkteVina1ndH) |
+| 133 | [Weaviate 配置参数与环境变量详解](https://www.quzuo.net/document/SI4fcbmhBnhM) | [https://www.quzuo.net/document/SI4fcbmhBnhM](https://www.quzuo.net/document/SI4fcbmhBnhM) |
+| 134 | [Weaviate 长文本截断与向量化上限实测](https://www.quzuo.net/document/Hc9gq25MV3CQ) | [https://www.quzuo.net/document/Hc9gq25MV3CQ](https://www.quzuo.net/document/Hc9gq25MV3CQ) |
+| 135 | [Weaviate 集合 Schema 在线变更与迁移矩阵实战](https://www.quzuo.net/document/7QU5TXms6Y7J) | [https://www.quzuo.net/document/7QU5TXms6Y7J](https://www.quzuo.net/document/7QU5TXms6Y7J) |
+| 136 | [Weaviate 集合级权限管控实战（社区版能力边界与反向代理 RBAC）](https://www.quzuo.net/document/GlIYMVe0FiF4) | [https://www.quzuo.net/document/GlIYMVe0FiF4](https://www.quzuo.net/document/GlIYMVe0FiF4) |
+| 137 | [Weaviate 集群 TLS 证书轮换与 mTLS 运维实战](https://www.quzuo.net/document/0eyQsGvFEtZ6) | [https://www.quzuo.net/document/0eyQsGvFEtZ6](https://www.quzuo.net/document/0eyQsGvFEtZ6) |
+| 138 | [Weaviate 集群水平扩容与缩容演练实战](https://www.quzuo.net/document/wqNns3NYqqZy) | [https://www.quzuo.net/document/wqNns3NYqqZy](https://www.quzuo.net/document/wqNns3NYqqZy) |
+| 139 | [Weaviate 集群节点掉线与数据不一致排查实战](https://www.quzuo.net/document/p7nVXy2BKOVB) | [https://www.quzuo.net/document/p7nVXy2BKOVB](https://www.quzuo.net/document/p7nVXy2BKOVB) |
 
 [← 返回文档总览](../README.md)
