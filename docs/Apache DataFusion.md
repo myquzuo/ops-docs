@@ -45,26 +45,30 @@
 | 39 | [Ballista 介绍与选型](https://www.quzuo.net/document/ajZFd10d64It) | [https://www.quzuo.net/document/ajZFd10d64It](https://www.quzuo.net/document/ajZFd10d64It) |
 | 40 | [Ballista 安装部署](https://www.quzuo.net/document/DA89OLhL9Bcp) | [https://www.quzuo.net/document/DA89OLhL9Bcp](https://www.quzuo.net/document/DA89OLhL9Bcp) |
 | 41 | [Ballista 自适应执行（AQE）调优实战](https://www.quzuo.net/document/DFhBhPaAsXNK) | [https://www.quzuo.net/document/DFhBhPaAsXNK](https://www.quzuo.net/document/DFhBhPaAsXNK) |
-| 42 | [Ballista 集群 Docker Compose 一键部署](https://www.quzuo.net/document/KTBLehdAxJJV) | [https://www.quzuo.net/document/KTBLehdAxJJV](https://www.quzuo.net/document/KTBLehdAxJJV) |
-| 43 | [CentOS 8 安装 Apache DataFusion 指南](https://www.quzuo.net/document/Yo3JKdcb1aMT) | [https://www.quzuo.net/document/Yo3JKdcb1aMT](https://www.quzuo.net/document/Yo3JKdcb1aMT) |
-| 44 | [DataFusion MERGE INTO 支持与湖表回写实战](https://www.quzuo.net/document/bbzTb083ENP8) | [https://www.quzuo.net/document/bbzTb083ENP8](https://www.quzuo.net/document/bbzTb083ENP8) |
-| 45 | [DataFusion MERGE INTO 支持与湖表回写实战](https://www.quzuo.net/document/OgWZQsc8EK2g) | [https://www.quzuo.net/document/OgWZQsc8EK2g](https://www.quzuo.net/document/OgWZQsc8EK2g) |
-| 46 | [DataFusion Parquet page index 与 bloom filter 下推加速实战](https://www.quzuo.net/document/1DO2HqrwNczg) | [https://www.quzuo.net/document/1DO2HqrwNczg](https://www.quzuo.net/document/1DO2HqrwNczg) |
-| 47 | [DataFusion SQL 方言兼容与函数库全景](https://www.quzuo.net/document/Kjys2wAi0oMK) | [https://www.quzuo.net/document/Kjys2wAi0oMK](https://www.quzuo.net/document/Kjys2wAi0oMK) |
-| 48 | [DataFusion SessionContext 与 SessionConfig 配置详解](https://www.quzuo.net/document/yr5bW7mztKI7) | [https://www.quzuo.net/document/yr5bW7mztKI7](https://www.quzuo.net/document/yr5bW7mztKI7) |
-| 49 | [DataFusion UDF／扩展执行隔离实践](https://www.quzuo.net/document/NFRnQbemNzaw) | [https://www.quzuo.net/document/NFRnQbemNzaw](https://www.quzuo.net/document/NFRnQbemNzaw) |
-| 50 | [DataFusion UserDefinedLogicalNode 自定义逻辑算子扩展实战](https://www.quzuo.net/document/QUBWQqBLGtwz) | [https://www.quzuo.net/document/QUBWQqBLGtwz](https://www.quzuo.net/document/QUBWQqBLGtwz) |
-| 51 | [DataFusion datafusion-proto 计划序列化与远程分发实战](https://www.quzuo.net/document/vjChZ0vlzhW4) | [https://www.quzuo.net/document/vjChZ0vlzhW4](https://www.quzuo.net/document/vjChZ0vlzhW4) |
-| 52 | [DataFusion functions 扩展包生态实战](https://www.quzuo.net/document/1Toy6ydBtDp0) | [https://www.quzuo.net/document/1Toy6ydBtDp0](https://www.quzuo.net/document/1Toy6ydBtDp0) |
-| 53 | [DataFusion vs Trino / ClickHouse 查询引擎对比](https://www.quzuo.net/document/9MDVdJEE34dY) | [https://www.quzuo.net/document/9MDVdJEE34dY](https://www.quzuo.net/document/9MDVdJEE34dY) |
-| 54 | [DataFusion 动态过滤器与范围分区优化实战](https://www.quzuo.net/document/4tZAJfCe4dzC) | [https://www.quzuo.net/document/4tZAJfCe4dzC](https://www.quzuo.net/document/4tZAJfCe4dzC) |
-| 55 | [DataFusion 可插拔 Spill 后端与大查询内存治理实战](https://www.quzuo.net/document/YleYsI9yKTqT) | [https://www.quzuo.net/document/YleYsI9yKTqT](https://www.quzuo.net/document/YleYsI9yKTqT) |
-| 56 | [DataFusion 定位解读：嵌入式引擎库 vs 独立数据库](https://www.quzuo.net/document/X964sdS9TiTr) | [https://www.quzuo.net/document/X964sdS9TiTr](https://www.quzuo.net/document/X964sdS9TiTr) |
-| 57 | [DataFusion 对象存储配置参数详解（S3／MinIO 兼容）](https://www.quzuo.net/document/MvpnqUbYXAIE) | [https://www.quzuo.net/document/MvpnqUbYXAIE](https://www.quzuo.net/document/MvpnqUbYXAIE) |
-| 58 | [DataFusion 执行参数详解：target_partitions／batch_size／memory pool](https://www.quzuo.net/document/G2yM49hEiNjR) | [https://www.quzuo.net/document/G2yM49hEiNjR](https://www.quzuo.net/document/G2yM49hEiNjR) |
-| 59 | [DataFusion 源码编译与开发环境搭建](https://www.quzuo.net/document/UxDsqTsk1vEy) | [https://www.quzuo.net/document/UxDsqTsk1vEy](https://www.quzuo.net/document/UxDsqTsk1vEy) |
-| 60 | [Ubuntu 22.04 安装 Apache DataFusion 指南](https://www.quzuo.net/document/eAJGSsP9fYYW) | [https://www.quzuo.net/document/eAJGSsP9fYYW](https://www.quzuo.net/document/eAJGSsP9fYYW) |
-| 61 | [datafusion-cli 元命令与本地查询实战详解](https://www.quzuo.net/document/QoQ3LOrh1Xob) | [https://www.quzuo.net/document/QoQ3LOrh1Xob](https://www.quzuo.net/document/QoQ3LOrh1Xob) |
-| 62 | [datafusion-cli 安装与本地查询实战（Rust／Cargo 工具链）](https://www.quzuo.net/document/t9BGccwFIl7f) | [https://www.quzuo.net/document/t9BGccwFIl7f](https://www.quzuo.net/document/t9BGccwFIl7f) |
+| 42 | [Ballista 配置详解](https://www.quzuo.net/document/2EwWYGgVfqUW) | [https://www.quzuo.net/document/2EwWYGgVfqUW](https://www.quzuo.net/document/2EwWYGgVfqUW) |
+| 43 | [Ballista 集群 Docker Compose 一键部署](https://www.quzuo.net/document/KTBLehdAxJJV) | [https://www.quzuo.net/document/KTBLehdAxJJV](https://www.quzuo.net/document/KTBLehdAxJJV) |
+| 44 | [CentOS 8 安装 Apache DataFusion 指南](https://www.quzuo.net/document/Yo3JKdcb1aMT) | [https://www.quzuo.net/document/Yo3JKdcb1aMT](https://www.quzuo.net/document/Yo3JKdcb1aMT) |
+| 45 | [DataFusion MERGE INTO 支持与湖表回写实战](https://www.quzuo.net/document/bbzTb083ENP8) | [https://www.quzuo.net/document/bbzTb083ENP8](https://www.quzuo.net/document/bbzTb083ENP8) |
+| 46 | [DataFusion MERGE INTO 支持与湖表回写实战](https://www.quzuo.net/document/OgWZQsc8EK2g) | [https://www.quzuo.net/document/OgWZQsc8EK2g](https://www.quzuo.net/document/OgWZQsc8EK2g) |
+| 47 | [DataFusion Parquet page index 与 bloom filter 下推加速实战](https://www.quzuo.net/document/1DO2HqrwNczg) | [https://www.quzuo.net/document/1DO2HqrwNczg](https://www.quzuo.net/document/1DO2HqrwNczg) |
+| 48 | [DataFusion SQL 方言兼容与函数库全景](https://www.quzuo.net/document/Kjys2wAi0oMK) | [https://www.quzuo.net/document/Kjys2wAi0oMK](https://www.quzuo.net/document/Kjys2wAi0oMK) |
+| 49 | [DataFusion SessionContext 与 SessionConfig 配置详解](https://www.quzuo.net/document/yr5bW7mztKI7) | [https://www.quzuo.net/document/yr5bW7mztKI7](https://www.quzuo.net/document/yr5bW7mztKI7) |
+| 50 | [DataFusion UDF/UDAF 开发指南](https://www.quzuo.net/document/cqqxO1I8n8g5) | [https://www.quzuo.net/document/cqqxO1I8n8g5](https://www.quzuo.net/document/cqqxO1I8n8g5) |
+| 51 | [DataFusion UDF／扩展执行隔离实践](https://www.quzuo.net/document/NFRnQbemNzaw) | [https://www.quzuo.net/document/NFRnQbemNzaw](https://www.quzuo.net/document/NFRnQbemNzaw) |
+| 52 | [DataFusion UserDefinedLogicalNode 自定义逻辑算子扩展实战](https://www.quzuo.net/document/QUBWQqBLGtwz) | [https://www.quzuo.net/document/QUBWQqBLGtwz](https://www.quzuo.net/document/QUBWQqBLGtwz) |
+| 53 | [DataFusion datafusion-proto 计划序列化与远程分发实战](https://www.quzuo.net/document/vjChZ0vlzhW4) | [https://www.quzuo.net/document/vjChZ0vlzhW4](https://www.quzuo.net/document/vjChZ0vlzhW4) |
+| 54 | [DataFusion functions 扩展包生态实战](https://www.quzuo.net/document/1Toy6ydBtDp0) | [https://www.quzuo.net/document/1Toy6ydBtDp0](https://www.quzuo.net/document/1Toy6ydBtDp0) |
+| 55 | [DataFusion vs Trino / ClickHouse 查询引擎对比](https://www.quzuo.net/document/9MDVdJEE34dY) | [https://www.quzuo.net/document/9MDVdJEE34dY](https://www.quzuo.net/document/9MDVdJEE34dY) |
+| 56 | [DataFusion 动态过滤器与范围分区优化实战](https://www.quzuo.net/document/4tZAJfCe4dzC) | [https://www.quzuo.net/document/4tZAJfCe4dzC](https://www.quzuo.net/document/4tZAJfCe4dzC) |
+| 57 | [DataFusion 可插拔 Spill 后端与大查询内存治理实战](https://www.quzuo.net/document/YleYsI9yKTqT) | [https://www.quzuo.net/document/YleYsI9yKTqT](https://www.quzuo.net/document/YleYsI9yKTqT) |
+| 58 | [DataFusion 定位解读：嵌入式引擎库 vs 独立数据库](https://www.quzuo.net/document/X964sdS9TiTr) | [https://www.quzuo.net/document/X964sdS9TiTr](https://www.quzuo.net/document/X964sdS9TiTr) |
+| 59 | [DataFusion 对象存储配置参数详解（S3／MinIO 兼容）](https://www.quzuo.net/document/MvpnqUbYXAIE) | [https://www.quzuo.net/document/MvpnqUbYXAIE](https://www.quzuo.net/document/MvpnqUbYXAIE) |
+| 60 | [DataFusion 执行参数详解：target_partitions／batch_size／memory pool](https://www.quzuo.net/document/G2yM49hEiNjR) | [https://www.quzuo.net/document/G2yM49hEiNjR](https://www.quzuo.net/document/G2yM49hEiNjR) |
+| 61 | [DataFusion 源码编译与开发环境搭建](https://www.quzuo.net/document/UxDsqTsk1vEy) | [https://www.quzuo.net/document/UxDsqTsk1vEy](https://www.quzuo.net/document/UxDsqTsk1vEy) |
+| 62 | [Ubuntu 22.04 安装 Apache DataFusion 指南](https://www.quzuo.net/document/eAJGSsP9fYYW) | [https://www.quzuo.net/document/eAJGSsP9fYYW](https://www.quzuo.net/document/eAJGSsP9fYYW) |
+| 63 | [datafusion-cli 元命令与本地查询实战详解](https://www.quzuo.net/document/QoQ3LOrh1Xob) | [https://www.quzuo.net/document/QoQ3LOrh1Xob](https://www.quzuo.net/document/QoQ3LOrh1Xob) |
+| 64 | [datafusion-cli 安装与本地查询实战（Rust／Cargo 工具链）](https://www.quzuo.net/document/t9BGccwFIl7f) | [https://www.quzuo.net/document/t9BGccwFIl7f](https://www.quzuo.net/document/t9BGccwFIl7f) |
+| 65 | [datafusion-python 介绍与选型](https://www.quzuo.net/document/cTKJEnfJnUcA) | [https://www.quzuo.net/document/cTKJEnfJnUcA](https://www.quzuo.net/document/cTKJEnfJnUcA) |
+| 66 | [datafusion-python 安装与配置详解](https://www.quzuo.net/document/AlZgPF5V9NXf) | [https://www.quzuo.net/document/AlZgPF5V9NXf](https://www.quzuo.net/document/AlZgPF5V9NXf) |
 
 [← 返回文档总览](../README.md)
