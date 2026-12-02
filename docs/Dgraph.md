@@ -10,6 +10,8 @@
 | 4 | [Dgraph 24 配置参数详解](https://www.quzuo.net/document/T0Zt0ue2cin9) | [https://www.quzuo.net/document/T0Zt0ue2cin9](https://www.quzuo.net/document/T0Zt0ue2cin9) |
 | 5 | [Dgraph 24 集群模式部署指南](https://www.quzuo.net/document/XaVZC8lVDUBw) | [https://www.quzuo.net/document/XaVZC8lVDUBw](https://www.quzuo.net/document/XaVZC8lVDUBw) |
 | 6 | [Dgraph 25.5.0 介绍与选型指南](https://www.quzuo.net/document/4e4bWQjUd9Cn) | [https://www.quzuo.net/document/4e4bWQjUd9Cn](https://www.quzuo.net/document/4e4bWQjUd9Cn) |
-| 7 | [Ubuntu 22.04 安装 Dgraph 24 指南](https://www.quzuo.net/document/ikioW7T0FT3K) | [https://www.quzuo.net/document/ikioW7T0FT3K](https://www.quzuo.net/document/ikioW7T0FT3K) |
+| 7 | [Dgraph Raft 组与副本数调优实战](https://www.quzuo.net/document/wzLJcEEbofRr) | [https://www.quzuo.net/document/wzLJcEEbofRr](https://www.quzuo.net/document/wzLJcEEbofRr) |
+| 8 | [Dgraph zero、alpha、Live Loader 与 Ratel 四组件架构详解](https://www.quzuo.net/document/jxvmzOERgQiL) | [https://www.quzuo.net/document/jxvmzOERgQiL](https://www.quzuo.net/document/jxvmzOERgQiL) |
+| 9 | [Ubuntu 22.04 安装 Dgraph 24 指南](https://www.quzuo.net/document/ikioW7T0FT3K) | [https://www.quzuo.net/document/ikioW7T0FT3K](https://www.quzuo.net/document/ikioW7T0FT3K) |
 
 [← 返回文档总览](../README.md)
