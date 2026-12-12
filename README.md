@@ -865,6 +865,7 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [MeiliSearch](docs/MeiliSearch.md) | [→ 查看](docs/MeiliSearch.md) |
 | [Memcached](docs/Memcached.md) | [→ 查看](docs/Memcached.md) |
 | [Memos](docs/Memos.md) | [→ 查看](docs/Memos.md) |
+| [Mercure](docs/Mercure.md) | [→ 查看](docs/Mercure.md) |
 | [Mercurial](docs/Mercurial.md) | [→ 查看](docs/Mercurial.md) |
 | [MeshCentral](docs/MeshCentral.md) | [→ 查看](docs/MeshCentral.md) |
 | [Metabase](docs/Metabase.md) | [→ 查看](docs/Metabase.md) |
@@ -901,6 +902,7 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [Nacos](docs/Nacos.md) | [→ 查看](docs/Nacos.md) |
 | [Naemon](docs/Naemon.md) | [→ 查看](docs/Naemon.md) |
 | [Nagios](docs/Nagios.md) | [→ 查看](docs/Nagios.md) |
+| [NanoMQ](docs/NanoMQ.md) | [→ 查看](docs/NanoMQ.md) |
 | [Navidrome](docs/Navidrome.md) | [→ 查看](docs/Navidrome.md) |
 | [Nebula VPN](docs/Nebula%20VPN.md) | [→ 查看](docs/Nebula%20VPN.md) |
 | [NebulaGraph](docs/NebulaGraph.md) | [→ 查看](docs/NebulaGraph.md) |
@@ -1158,6 +1160,7 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [SoftEther VPN](docs/SoftEther%20VPN.md) | [→ 查看](docs/SoftEther%20VPN.md) |
 | [Solara](docs/Solara.md) | [→ 查看](docs/Solara.md) |
 | [SolidInvoice](docs/SolidInvoice.md) | [→ 查看](docs/SolidInvoice.md) |
+| [SonarQube](docs/SonarQube.md) | [→ 查看](docs/SonarQube.md) |
 | [Sonic](docs/Sonic.md) | [→ 查看](docs/Sonic.md) |
 | [Sosse](docs/Sosse.md) | [→ 查看](docs/Sosse.md) |
 | [Sourcehut](docs/Sourcehut.md) | [→ 查看](docs/Sourcehut.md) |
