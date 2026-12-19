@@ -1098,6 +1098,7 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [Roundcube](docs/Roundcube.md) | [→ 查看](docs/Roundcube.md) |
 | [Roundup](docs/Roundup.md) | [→ 查看](docs/Roundup.md) |
 | [Routr](docs/Routr.md) | [→ 查看](docs/Routr.md) |
+| [Rspamd](docs/Rspamd.md) | [→ 查看](docs/Rspamd.md) |
 | [Ruby](docs/Ruby.md) | [→ 查看](docs/Ruby.md) |
 | [Rudder](docs/Rudder.md) | [→ 查看](docs/Rudder.md) |
 | [Rukovoditel](docs/Rukovoditel.md) | [→ 查看](docs/Rukovoditel.md) |
