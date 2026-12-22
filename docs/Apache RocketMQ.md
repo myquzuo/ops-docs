@@ -69,12 +69,13 @@
 | 63 | [Apache RocketMQ 磁盘故障数据恢复演练实战](https://www.quzuo.net/document/lAGsPrSU1KUw) | [https://www.quzuo.net/document/lAGsPrSU1KUw](https://www.quzuo.net/document/lAGsPrSU1KUw) |
 | 64 | [Apache RocketMQ 终端命令参数使用示例](https://www.quzuo.net/document/Sq6mtciNRyIU) | [https://www.quzuo.net/document/Sq6mtciNRyIU](https://www.quzuo.net/document/Sq6mtciNRyIU) |
 | 65 | [Apache RocketMQ 节点、磁盘与网络故障排查实战](https://www.quzuo.net/document/50lt0ddplnLX) | [https://www.quzuo.net/document/50lt0ddplnLX](https://www.quzuo.net/document/50lt0ddplnLX) |
-| 66 | [Apache RocketMQ 配置文件详解](https://www.quzuo.net/document/qtdvlCyc2ArB) | [https://www.quzuo.net/document/qtdvlCyc2ArB](https://www.quzuo.net/document/qtdvlCyc2ArB) |
-| 67 | [Apache RocketMQ 配置版本管理与灰度变更实战](https://www.quzuo.net/document/cOfLWRZnRa00) | [https://www.quzuo.net/document/cOfLWRZnRa00](https://www.quzuo.net/document/cOfLWRZnRa00) |
-| 68 | [Apache RocketMQ 集群扩缩容与数据再平衡实战](https://www.quzuo.net/document/ANpXKeAeGCS6) | [https://www.quzuo.net/document/ANpXKeAeGCS6](https://www.quzuo.net/document/ANpXKeAeGCS6) |
-| 69 | [Apache RocketMQ 集群故障演练（主节点宕机／网络分区／磁盘故障）](https://www.quzuo.net/document/lfNKm5ZHMQOs) | [https://www.quzuo.net/document/lfNKm5ZHMQOs](https://www.quzuo.net/document/lfNKm5ZHMQOs) |
-| 70 | [RocketMQ Dashboard 介绍与使用实战](https://www.quzuo.net/document/Hryt6QHl5sxQ) | [https://www.quzuo.net/document/Hryt6QHl5sxQ](https://www.quzuo.net/document/Hryt6QHl5sxQ) |
-| 71 | [Ubuntu 22.04 分布式部署 Apache RocketMQ 指南](https://www.quzuo.net/document/7QmuNDRv8u8a) | [https://www.quzuo.net/document/7QmuNDRv8u8a](https://www.quzuo.net/document/7QmuNDRv8u8a) |
-| 72 | [Ubuntu 22.04 单节点伪集群部署 Apache RocketMQ 指南](https://www.quzuo.net/document/X2JrRB9Xp70a) | [https://www.quzuo.net/document/X2JrRB9Xp70a](https://www.quzuo.net/document/X2JrRB9Xp70a) |
+| 66 | [Apache RocketMQ 认证与授权实战（ACL／TLS／gRPC 认证）](https://www.quzuo.net/document/Y8W4HXytviB3) | [https://www.quzuo.net/document/Y8W4HXytviB3](https://www.quzuo.net/document/Y8W4HXytviB3) |
+| 67 | [Apache RocketMQ 配置文件详解](https://www.quzuo.net/document/qtdvlCyc2ArB) | [https://www.quzuo.net/document/qtdvlCyc2ArB](https://www.quzuo.net/document/qtdvlCyc2ArB) |
+| 68 | [Apache RocketMQ 配置版本管理与灰度变更实战](https://www.quzuo.net/document/cOfLWRZnRa00) | [https://www.quzuo.net/document/cOfLWRZnRa00](https://www.quzuo.net/document/cOfLWRZnRa00) |
+| 69 | [Apache RocketMQ 集群扩缩容与数据再平衡实战](https://www.quzuo.net/document/ANpXKeAeGCS6) | [https://www.quzuo.net/document/ANpXKeAeGCS6](https://www.quzuo.net/document/ANpXKeAeGCS6) |
+| 70 | [Apache RocketMQ 集群故障演练（主节点宕机／网络分区／磁盘故障）](https://www.quzuo.net/document/lfNKm5ZHMQOs) | [https://www.quzuo.net/document/lfNKm5ZHMQOs](https://www.quzuo.net/document/lfNKm5ZHMQOs) |
+| 71 | [RocketMQ Dashboard 介绍与使用实战](https://www.quzuo.net/document/Hryt6QHl5sxQ) | [https://www.quzuo.net/document/Hryt6QHl5sxQ](https://www.quzuo.net/document/Hryt6QHl5sxQ) |
+| 72 | [Ubuntu 22.04 分布式部署 Apache RocketMQ 指南](https://www.quzuo.net/document/7QmuNDRv8u8a) | [https://www.quzuo.net/document/7QmuNDRv8u8a](https://www.quzuo.net/document/7QmuNDRv8u8a) |
+| 73 | [Ubuntu 22.04 单节点伪集群部署 Apache RocketMQ 指南](https://www.quzuo.net/document/X2JrRB9Xp70a) | [https://www.quzuo.net/document/X2JrRB9Xp70a](https://www.quzuo.net/document/X2JrRB9Xp70a) |
 
 [← 返回文档总览](../README.md)

@@ -60,7 +60,7 @@
 | 54 | [ClickHouse 官方新 CLI clickhousectl 使用指南](https://www.quzuo.net/document/BKxx1HupbWit) | [https://www.quzuo.net/document/BKxx1HupbWit](https://www.quzuo.net/document/BKxx1HupbWit) |
 | 55 | [ClickHouse 审计日志方案（基于 query_log）](https://www.quzuo.net/document/wVIBoVdyNT84) | [https://www.quzuo.net/document/wVIBoVdyNT84](https://www.quzuo.net/document/wVIBoVdyNT84) |
 | 56 | [ClickHouse 异步写入优化 async_insert 实战](https://www.quzuo.net/document/xO7zi9R2uJ8M) | [https://www.quzuo.net/document/xO7zi9R2uJ8M](https://www.quzuo.net/document/xO7zi9R2uJ8M) |
-| 57 | [ClickHouse 数据导入方式总览（INSERT / HTTP / S3 / s3Cluster）](https://www.quzuo.net/document/xvp6WTCfiXNL) | [https://www.quzuo.net/document/xvp6WTCfiXNL](https://www.quzuo.net/document/xvp6WTCfiXNL) |
+| 57 | [ClickHouse 数据导入方式总览（INSERT - HTTP - S3 - s3Cluster）](https://www.quzuo.net/document/xvp6WTCfiXNL) | [https://www.quzuo.net/document/xvp6WTCfiXNL](https://www.quzuo.net/document/xvp6WTCfiXNL) |
 | 58 | [ClickHouse 日志集中采集实战](https://www.quzuo.net/document/WrmCibq7Zmbo) | [https://www.quzuo.net/document/WrmCibq7Zmbo](https://www.quzuo.net/document/WrmCibq7Zmbo) |
 | 59 | [ClickHouse 旧版本升级 26.x LTS 实战](https://www.quzuo.net/document/LRvthHTSYdOI) | [https://www.quzuo.net/document/LRvthHTSYdOI](https://www.quzuo.net/document/LRvthHTSYdOI) |
 | 60 | [ClickHouse 查询执行新特性实战（Parallel Replicas / 惰性物化 / DISTINCT 溢盘）](https://www.quzuo.net/document/shCxcdkXvHd5) | [https://www.quzuo.net/document/shCxcdkXvHd5](https://www.quzuo.net/document/shCxcdkXvHd5) |
@@ -81,7 +81,7 @@
 | 75 | [CoalescingMergeTree 列级部分更新引擎实战](https://www.quzuo.net/document/sL6EwC3LyzqO) | [https://www.quzuo.net/document/sL6EwC3LyzqO](https://www.quzuo.net/document/sL6EwC3LyzqO) |
 | 76 | [Debezium → Kafka → ClickHouse CDC 接入实战](https://www.quzuo.net/document/JNo5QtGV6XsI) | [https://www.quzuo.net/document/JNo5QtGV6XsI](https://www.quzuo.net/document/JNo5QtGV6XsI) |
 | 77 | [Debian 12 安装 ClickHouse 26.x LTS 指南](https://www.quzuo.net/document/9Wr6EHr6VZjc) | [https://www.quzuo.net/document/9Wr6EHr6VZjc](https://www.quzuo.net/document/9Wr6EHr6VZjc) |
-| 78 | [Filebeat/Vector + Kafka + ClickHouse 日志链路实战](https://www.quzuo.net/document/QK2A4ABSEdK0) | [https://www.quzuo.net/document/QK2A4ABSEdK0](https://www.quzuo.net/document/QK2A4ABSEdK0) |
+| 78 | [Filebeat-Vector + Kafka + ClickHouse 日志链路实战](https://www.quzuo.net/document/QK2A4ABSEdK0) | [https://www.quzuo.net/document/QK2A4ABSEdK0](https://www.quzuo.net/document/QK2A4ABSEdK0) |
 | 79 | [Grafana / Superset 对接 ClickHouse BI 实战](https://www.quzuo.net/document/hmsEICfXsT78) | [https://www.quzuo.net/document/hmsEICfXsT78](https://www.quzuo.net/document/hmsEICfXsT78) |
 | 80 | [Kafka 实时接入 ClickHouse 实战 Kafka Engine 与物化视图](https://www.quzuo.net/document/qLm6ozrxnhuW) | [https://www.quzuo.net/document/qLm6ozrxnhuW](https://www.quzuo.net/document/qLm6ozrxnhuW) |
 | 81 | [Lightweight UPDATE 与 DELETE 用法与限制](https://www.quzuo.net/document/E3vaUcASMxZW) | [https://www.quzuo.net/document/E3vaUcASMxZW](https://www.quzuo.net/document/E3vaUcASMxZW) |
