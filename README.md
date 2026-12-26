@@ -960,7 +960,6 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [OpenLDAP](docs/OpenLDAP.md) | [→ 查看](docs/OpenLDAP.md) |
 | [OpenMAIC](docs/OpenMAIC.md) | [→ 查看](docs/OpenMAIC.md) |
 | [OpenMediaVault](docs/OpenMediaVault.md) | [→ 查看](docs/OpenMediaVault.md) |
-| [OpenObserve](docs/OpenObserve.md) | [→ 查看](docs/OpenObserve.md) |
 | [OpenProject](docs/OpenProject.md) | [→ 查看](docs/OpenProject.md) |
 | [OpenResty](docs/OpenResty.md) | [→ 查看](docs/OpenResty.md) |
 | [OpenSMTPD](docs/OpenSMTPD.md) | [→ 查看](docs/OpenSMTPD.md) |
@@ -1088,7 +1087,6 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [Request Tracker](docs/Request%20Tracker.md) | [→ 查看](docs/Request%20Tracker.md) |
 | [ResourceSpace](docs/ResourceSpace.md) | [→ 查看](docs/ResourceSpace.md) |
 | [Restic](docs/Restic.md) | [→ 查看](docs/Restic.md) |
-| [Restreamer](docs/Restreamer.md) | [→ 查看](docs/Restreamer.md) |
 | [RetroShare](docs/RetroShare.md) | [→ 查看](docs/RetroShare.md) |
 | [Review Board](docs/Review%20Board.md) | [→ 查看](docs/Review%20Board.md) |
 | [Revive Adserver](docs/Revive%20Adserver.md) | [→ 查看](docs/Revive%20Adserver.md) |
@@ -1217,7 +1215,6 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [Teampass](docs/Teampass.md) | [→ 查看](docs/Teampass.md) |
 | [Technitium DNS](docs/Technitium%20DNS.md) | [→ 查看](docs/Technitium%20DNS.md) |
 | [Tekton](docs/Tekton.md) | [→ 查看](docs/Tekton.md) |
-| [Telegraf](docs/Telegraf.md) | [→ 查看](docs/Telegraf.md) |
 | [Teleport](docs/Teleport.md) | [→ 查看](docs/Teleport.md) |
 | [Tempo](docs/Tempo.md) | [→ 查看](docs/Tempo.md) |
 | [Temporal](docs/Temporal.md) | [→ 查看](docs/Temporal.md) |

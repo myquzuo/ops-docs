@@ -4,27 +4,27 @@
 
 | # | 技术文档 | 在线地址 |
 |---|---|---|
-| 1 | [CentOS 8 安装 etcd 3.7 指南](https://www.quzuo.net/document/g9E2VHt116Vy) | [https://www.quzuo.net/document/g9E2VHt116Vy](https://www.quzuo.net/document/g9E2VHt116Vy) |
-| 2 | [Debian 12 安装 etcd 3.7 指南](https://www.quzuo.net/document/ROlkkmnMNHqc) | [https://www.quzuo.net/document/ROlkkmnMNHqc](https://www.quzuo.net/document/ROlkkmnMNHqc) |
-| 3 | [K8s etcd 数据迁移实战（snapshot 跨集群搬迁与 hash 校验）](https://www.quzuo.net/document/RQGGAAiUtptQ) | [https://www.quzuo.net/document/RQGGAAiUtptQ](https://www.quzuo.net/document/RQGGAAiUtptQ) |
-| 4 | [K8s 生产 etcd 运维实战](https://www.quzuo.net/document/5pZI03HcgkAd) | [https://www.quzuo.net/document/5pZI03HcgkAd](https://www.quzuo.net/document/5pZI03HcgkAd) |
-| 5 | [Rocky Linux 9 / AlmaLinux 9 安装 etcd 3.7 指南](https://www.quzuo.net/document/Yu3j5A1fPyQQ) | [https://www.quzuo.net/document/Yu3j5A1fPyQQ](https://www.quzuo.net/document/Yu3j5A1fPyQQ) |
-| 6 | [Ubuntu 22.04 安装 etcd 3.7 指南](https://www.quzuo.net/document/x3FMnUgXslzE) | [https://www.quzuo.net/document/x3FMnUgXslzE](https://www.quzuo.net/document/x3FMnUgXslzE) |
-| 7 | [Ubuntu 24.04 安装 etcd 3.7 指南](https://www.quzuo.net/document/cXL8HUe0Xbsf) | [https://www.quzuo.net/document/cXL8HUe0Xbsf](https://www.quzuo.net/document/cXL8HUe0Xbsf) |
-| 8 | [etcd + Prometheus + Grafana 监控部署](https://www.quzuo.net/document/K0dYezqtWtwP) | [https://www.quzuo.net/document/K0dYezqtWtwP](https://www.quzuo.net/document/K0dYezqtWtwP) |
-| 9 | [etcd 3.4 与 3.5 升级到 3.7 版本实战](https://www.quzuo.net/document/7rGKKQwSwP6u) | [https://www.quzuo.net/document/7rGKKQwSwP6u](https://www.quzuo.net/document/7rGKKQwSwP6u) |
-| 10 | [etcd 3.6 / 3.7 新特性总览](https://www.quzuo.net/document/NJzAc5hhSdW1) | [https://www.quzuo.net/document/NJzAc5hhSdW1](https://www.quzuo.net/document/NJzAc5hhSdW1) |
-| 11 | [etcd 3.6 内存优化详解](https://www.quzuo.net/document/u0bDKsxb3HA2) | [https://www.quzuo.net/document/u0bDKsxb3HA2](https://www.quzuo.net/document/u0bDKsxb3HA2) |
-| 12 | [etcd 3.6 破坏性变更详解（peer 端点不再服务客户端 / etcdctl 与 etcdutl 职责边界 / 新旧二进制 schema 不兼容，升级必读）](https://www.quzuo.net/document/JdZupt3cfulE) | [https://www.quzuo.net/document/JdZupt3cfulE](https://www.quzuo.net/document/JdZupt3cfulE) |
-| 13 | [etcd 3.7 Docker Compose 部署指南](https://www.quzuo.net/document/XYfMoScHNus8) | [https://www.quzuo.net/document/XYfMoScHNus8](https://www.quzuo.net/document/XYfMoScHNus8) |
-| 14 | [etcd 3.7 keys-only Range 优化实战](https://www.quzuo.net/document/sn9LlIrtmI6N) | [https://www.quzuo.net/document/sn9LlIrtmI6N](https://www.quzuo.net/document/sn9LlIrtmI6N) |
-| 15 | [etcd 3.7 分布式集群部署指南](https://www.quzuo.net/document/bAYcv1ImIBHf) | [https://www.quzuo.net/document/bAYcv1ImIBHf](https://www.quzuo.net/document/bAYcv1ImIBHf) |
-| 16 | [etcd 3.7 命令与运维指南](https://www.quzuo.net/document/TSHVkSRTw06Z) | [https://www.quzuo.net/document/TSHVkSRTw06Z](https://www.quzuo.net/document/TSHVkSRTw06Z) |
-| 17 | [etcd 3.7 配置参数详解](https://www.quzuo.net/document/3swfeRHboIth) | [https://www.quzuo.net/document/3swfeRHboIth](https://www.quzuo.net/document/3swfeRHboIth) |
-| 18 | [etcd 3.7.2 介绍与选型指南](https://www.quzuo.net/document/VfLnCB7u05Cq) | [https://www.quzuo.net/document/VfLnCB7u05Cq](https://www.quzuo.net/document/VfLnCB7u05Cq) |
-| 19 | [etcd Go 客户端 clientv3 使用与配置实战](https://www.quzuo.net/document/cPIumQ1eFno5) | [https://www.quzuo.net/document/cPIumQ1eFno5](https://www.quzuo.net/document/cPIumQ1eFno5) |
-| 20 | [etcd JWT 认证配置实战](https://www.quzuo.net/document/sezBKshkOorz) | [https://www.quzuo.net/document/sezBKshkOorz](https://www.quzuo.net/document/sezBKshkOorz) |
-| 21 | [etcd Java 客户端（jetcd）使用指南](https://www.quzuo.net/document/EUYHl1Szdpda) | [https://www.quzuo.net/document/EUYHl1Szdpda](https://www.quzuo.net/document/EUYHl1Szdpda) |
+| 1 | [etcd + Prometheus + Grafana 监控部署](https://www.quzuo.net/document/K0dYezqtWtwP) | [https://www.quzuo.net/document/K0dYezqtWtwP](https://www.quzuo.net/document/K0dYezqtWtwP) |
+| 2 | [etcd 3.4 与 3.5 升级到 3.7 版本实战](https://www.quzuo.net/document/7rGKKQwSwP6u) | [https://www.quzuo.net/document/7rGKKQwSwP6u](https://www.quzuo.net/document/7rGKKQwSwP6u) |
+| 3 | [etcd 3.6 / 3.7 新特性总览](https://www.quzuo.net/document/NJzAc5hhSdW1) | [https://www.quzuo.net/document/NJzAc5hhSdW1](https://www.quzuo.net/document/NJzAc5hhSdW1) |
+| 4 | [etcd 3.6 内存优化详解](https://www.quzuo.net/document/u0bDKsxb3HA2) | [https://www.quzuo.net/document/u0bDKsxb3HA2](https://www.quzuo.net/document/u0bDKsxb3HA2) |
+| 5 | [etcd 3.6 破坏性变更详解（peer 端点不再服务客户端 / etcdctl 与 etcdutl 职责边界 / 新旧二进制 schema 不兼容，升级必读）](https://www.quzuo.net/document/JdZupt3cfulE) | [https://www.quzuo.net/document/JdZupt3cfulE](https://www.quzuo.net/document/JdZupt3cfulE) |
+| 6 | [etcd 3.7 CentOS 8 安装指南](https://www.quzuo.net/document/g9E2VHt116Vy) | [https://www.quzuo.net/document/g9E2VHt116Vy](https://www.quzuo.net/document/g9E2VHt116Vy) |
+| 7 | [etcd 3.7 Debian 12 安装指南](https://www.quzuo.net/document/ROlkkmnMNHqc) | [https://www.quzuo.net/document/ROlkkmnMNHqc](https://www.quzuo.net/document/ROlkkmnMNHqc) |
+| 8 | [etcd 3.7 Docker Compose 部署指南](https://www.quzuo.net/document/XYfMoScHNus8) | [https://www.quzuo.net/document/XYfMoScHNus8](https://www.quzuo.net/document/XYfMoScHNus8) |
+| 9 | [etcd 3.7 Rocky Linux 9 ／ AlmaLinux 9 安装指南](https://www.quzuo.net/document/Yu3j5A1fPyQQ) | [https://www.quzuo.net/document/Yu3j5A1fPyQQ](https://www.quzuo.net/document/Yu3j5A1fPyQQ) |
+| 10 | [etcd 3.7 Ubuntu 22.04 安装指南](https://www.quzuo.net/document/x3FMnUgXslzE) | [https://www.quzuo.net/document/x3FMnUgXslzE](https://www.quzuo.net/document/x3FMnUgXslzE) |
+| 11 | [etcd 3.7 Ubuntu 24.04 安装指南](https://www.quzuo.net/document/cXL8HUe0Xbsf) | [https://www.quzuo.net/document/cXL8HUe0Xbsf](https://www.quzuo.net/document/cXL8HUe0Xbsf) |
+| 12 | [etcd 3.7 keys-only Range 优化实战](https://www.quzuo.net/document/sn9LlIrtmI6N) | [https://www.quzuo.net/document/sn9LlIrtmI6N](https://www.quzuo.net/document/sn9LlIrtmI6N) |
+| 13 | [etcd 3.7 分布式集群部署指南](https://www.quzuo.net/document/bAYcv1ImIBHf) | [https://www.quzuo.net/document/bAYcv1ImIBHf](https://www.quzuo.net/document/bAYcv1ImIBHf) |
+| 14 | [etcd 3.7 命令与运维指南](https://www.quzuo.net/document/TSHVkSRTw06Z) | [https://www.quzuo.net/document/TSHVkSRTw06Z](https://www.quzuo.net/document/TSHVkSRTw06Z) |
+| 15 | [etcd 3.7 配置参数详解](https://www.quzuo.net/document/3swfeRHboIth) | [https://www.quzuo.net/document/3swfeRHboIth](https://www.quzuo.net/document/3swfeRHboIth) |
+| 16 | [etcd 3.7.2 介绍与选型指南](https://www.quzuo.net/document/VfLnCB7u05Cq) | [https://www.quzuo.net/document/VfLnCB7u05Cq](https://www.quzuo.net/document/VfLnCB7u05Cq) |
+| 17 | [etcd Go 客户端 clientv3 使用与配置实战](https://www.quzuo.net/document/cPIumQ1eFno5) | [https://www.quzuo.net/document/cPIumQ1eFno5](https://www.quzuo.net/document/cPIumQ1eFno5) |
+| 18 | [etcd JWT 认证配置实战](https://www.quzuo.net/document/sezBKshkOorz) | [https://www.quzuo.net/document/sezBKshkOorz](https://www.quzuo.net/document/sezBKshkOorz) |
+| 19 | [etcd Java 客户端（jetcd）使用指南](https://www.quzuo.net/document/EUYHl1Szdpda) | [https://www.quzuo.net/document/EUYHl1Szdpda](https://www.quzuo.net/document/EUYHl1Szdpda) |
+| 20 | [etcd K8s 数据迁移实战（snapshot 跨集群搬迁与 hash 校验）](https://www.quzuo.net/document/RQGGAAiUtptQ) | [https://www.quzuo.net/document/RQGGAAiUtptQ](https://www.quzuo.net/document/RQGGAAiUtptQ) |
+| 21 | [etcd K8s 生产运维实战](https://www.quzuo.net/document/5pZI03HcgkAd) | [https://www.quzuo.net/document/5pZI03HcgkAd](https://www.quzuo.net/document/5pZI03HcgkAd) |
 | 22 | [etcd MVCC 与 revision 机制详解（compact / 历史窗口 / watch 进度）](https://www.quzuo.net/document/uHlF1d0moOda) | [https://www.quzuo.net/document/uHlF1d0moOda](https://www.quzuo.net/document/uHlF1d0moOda) |
 | 23 | [etcd Prometheus 官方监控规则介绍与选型](https://www.quzuo.net/document/iIr9ElhjLUli) | [https://www.quzuo.net/document/iIr9ElhjLUli](https://www.quzuo.net/document/iIr9ElhjLUli) |
 | 24 | [etcd Prometheus 官方监控规则部署实战](https://www.quzuo.net/document/GnykptPP1SIY) | [https://www.quzuo.net/document/GnykptPP1SIY](https://www.quzuo.net/document/GnykptPP1SIY) |
@@ -80,24 +80,24 @@
 | 74 | [etcd 慢请求诊断实战（server 延迟日志：wal_fsync / backend_commit / apply / slow checker）](https://www.quzuo.net/document/5syaPUv0aiFK) | [https://www.quzuo.net/document/5syaPUv0aiFK](https://www.quzuo.net/document/5syaPUv0aiFK) |
 | 75 | [etcd 数据损坏告警处理实战](https://www.quzuo.net/document/NdYf3k5G35GJ) | [https://www.quzuo.net/document/NdYf3k5G35GJ](https://www.quzuo.net/document/NdYf3k5G35GJ) |
 | 76 | [etcd 数据目录损坏恢复实战（WAL 与 BBolt backend 损坏场景）](https://www.quzuo.net/document/Lz5O83WjTh5N) | [https://www.quzuo.net/document/Lz5O83WjTh5N](https://www.quzuo.net/document/Lz5O83WjTh5N) |
-| 77 | [etcd 核心告警规则解读与落地实战](https://www.quzuo.net/document/zuUAHS47slbP) | [https://www.quzuo.net/document/zuUAHS47slbP](https://www.quzuo.net/document/zuUAHS47slbP) |
-| 78 | [etcd 版本路线图与 K8s 版本兼容矩阵解读](https://www.quzuo.net/document/HPrqGcXveLGB) | [https://www.quzuo.net/document/HPrqGcXveLGB](https://www.quzuo.net/document/HPrqGcXveLGB) |
-| 79 | [etcd 生产配置模板与调优基线](https://www.quzuo.net/document/Hqfy6YbiD2GL) | [https://www.quzuo.net/document/Hqfy6YbiD2GL](https://www.quzuo.net/document/Hqfy6YbiD2GL) |
-| 80 | [etcd 磁盘性能实测与硬件选型实战](https://www.quzuo.net/document/NrZ5fIgQiOa0) | [https://www.quzuo.net/document/NrZ5fIgQiOa0](https://www.quzuo.net/document/NrZ5fIgQiOa0) |
-| 81 | [etcd 磁盘满与 NOSPACE 告警应急处理](https://www.quzuo.net/document/bGQTRWeVUCH4) | [https://www.quzuo.net/document/bGQTRWeVUCH4](https://www.quzuo.net/document/bGQTRWeVUCH4) |
-| 82 | [etcd 网络分区与脑裂风险排查实战](https://www.quzuo.net/document/q6KqvQWObWI2) | [https://www.quzuo.net/document/q6KqvQWObWI2](https://www.quzuo.net/document/q6KqvQWObWI2) |
-| 83 | [etcd 网络隔离与防火墙访问控制（client/peer 端口分离管控）](https://www.quzuo.net/document/JUCRaJRlEUtf) | [https://www.quzuo.net/document/JUCRaJRlEUtf](https://www.quzuo.net/document/JUCRaJRlEUtf) |
-| 84 | [etcd 证书轮换与 CA 管理实战](https://www.quzuo.net/document/PrJGhiWRqqSc) | [https://www.quzuo.net/document/PrJGhiWRqqSc](https://www.quzuo.net/document/PrJGhiWRqqSc) |
-| 85 | [etcd 跨集群容灾双写方案实战（应用层双写与一致性校验）](https://www.quzuo.net/document/hyPBSlfmGXhR) | [https://www.quzuo.net/document/hyPBSlfmGXhR](https://www.quzuo.net/document/hyPBSlfmGXhR) |
-| 86 | [etcd 集群在线机房迁移实战（逐 member 迁移新机器）](https://www.quzuo.net/document/um2OLyV35mXi) | [https://www.quzuo.net/document/um2OLyV35mXi](https://www.quzuo.net/document/um2OLyV35mXi) |
-| 87 | [etcd 集群规模规划与性能权衡实战（3/5/7 节点写入放大实测对比）](https://www.quzuo.net/document/fzUc3EPYawcK) | [https://www.quzuo.net/document/fzUc3EPYawcK](https://www.quzuo.net/document/fzUc3EPYawcK) |
-| 88 | [etcd 高写入场景性能优化（客户端批量 / 并发控制 / lease 复用）](https://www.quzuo.net/document/qrYzsMsHIzro) | [https://www.quzuo.net/document/qrYzsMsHIzro](https://www.quzuo.net/document/qrYzsMsHIzro) |
-| 89 | [etcd 鲁棒性测试与一致性校验详解](https://www.quzuo.net/document/RHE0M5o9GKXm) | [https://www.quzuo.net/document/RHE0M5o9GKXm](https://www.quzuo.net/document/RHE0M5o9GKXm) |
-| 90 | [etcd-operator 工作组与新 Operator 生态详解](https://www.quzuo.net/document/b4hHIuDqXapR) | [https://www.quzuo.net/document/b4hHIuDqXapR](https://www.quzuo.net/document/b4hHIuDqXapR) |
-| 91 | [etcdctl check 内置集群巡检实战](https://www.quzuo.net/document/nSpeGBuJthBZ) | [https://www.quzuo.net/document/nSpeGBuJthBZ](https://www.quzuo.net/document/nSpeGBuJthBZ) |
-| 92 | [etcdctl make-mirror 跨集群数据镜像实战](https://www.quzuo.net/document/ARXqt1BLjL9K) | [https://www.quzuo.net/document/ARXqt1BLjL9K](https://www.quzuo.net/document/ARXqt1BLjL9K) |
-| 93 | [etcdctl v3 全命令详解](https://www.quzuo.net/document/Rvv58qqe4DqK) | [https://www.quzuo.net/document/Rvv58qqe4DqK](https://www.quzuo.net/document/Rvv58qqe4DqK) |
-| 94 | [etcdutl snapshot 与数据目录工具详解](https://www.quzuo.net/document/RAMcz8ekwFCq) | [https://www.quzuo.net/document/RAMcz8ekwFCq](https://www.quzuo.net/document/RAMcz8ekwFCq) |
-| 95 | [基于 etcd 的服务发现与分布式配置中心方案实战](https://www.quzuo.net/document/1y1U4mCN2elS) | [https://www.quzuo.net/document/1y1U4mCN2elS](https://www.quzuo.net/document/1y1U4mCN2elS) |
+| 77 | [etcd 服务发现与分布式配置中心方案实战](https://www.quzuo.net/document/1y1U4mCN2elS) | [https://www.quzuo.net/document/1y1U4mCN2elS](https://www.quzuo.net/document/1y1U4mCN2elS) |
+| 78 | [etcd 核心告警规则解读与落地实战](https://www.quzuo.net/document/zuUAHS47slbP) | [https://www.quzuo.net/document/zuUAHS47slbP](https://www.quzuo.net/document/zuUAHS47slbP) |
+| 79 | [etcd 版本路线图与 K8s 版本兼容矩阵解读](https://www.quzuo.net/document/HPrqGcXveLGB) | [https://www.quzuo.net/document/HPrqGcXveLGB](https://www.quzuo.net/document/HPrqGcXveLGB) |
+| 80 | [etcd 生产配置模板与调优基线](https://www.quzuo.net/document/Hqfy6YbiD2GL) | [https://www.quzuo.net/document/Hqfy6YbiD2GL](https://www.quzuo.net/document/Hqfy6YbiD2GL) |
+| 81 | [etcd 磁盘性能实测与硬件选型实战](https://www.quzuo.net/document/NrZ5fIgQiOa0) | [https://www.quzuo.net/document/NrZ5fIgQiOa0](https://www.quzuo.net/document/NrZ5fIgQiOa0) |
+| 82 | [etcd 磁盘满与 NOSPACE 告警应急处理](https://www.quzuo.net/document/bGQTRWeVUCH4) | [https://www.quzuo.net/document/bGQTRWeVUCH4](https://www.quzuo.net/document/bGQTRWeVUCH4) |
+| 83 | [etcd 网络分区与脑裂风险排查实战](https://www.quzuo.net/document/q6KqvQWObWI2) | [https://www.quzuo.net/document/q6KqvQWObWI2](https://www.quzuo.net/document/q6KqvQWObWI2) |
+| 84 | [etcd 网络隔离与防火墙访问控制（client/peer 端口分离管控）](https://www.quzuo.net/document/JUCRaJRlEUtf) | [https://www.quzuo.net/document/JUCRaJRlEUtf](https://www.quzuo.net/document/JUCRaJRlEUtf) |
+| 85 | [etcd 证书轮换与 CA 管理实战](https://www.quzuo.net/document/PrJGhiWRqqSc) | [https://www.quzuo.net/document/PrJGhiWRqqSc](https://www.quzuo.net/document/PrJGhiWRqqSc) |
+| 86 | [etcd 跨集群容灾双写方案实战（应用层双写与一致性校验）](https://www.quzuo.net/document/hyPBSlfmGXhR) | [https://www.quzuo.net/document/hyPBSlfmGXhR](https://www.quzuo.net/document/hyPBSlfmGXhR) |
+| 87 | [etcd 集群在线机房迁移实战（逐 member 迁移新机器）](https://www.quzuo.net/document/um2OLyV35mXi) | [https://www.quzuo.net/document/um2OLyV35mXi](https://www.quzuo.net/document/um2OLyV35mXi) |
+| 88 | [etcd 集群规模规划与性能权衡实战（3/5/7 节点写入放大实测对比）](https://www.quzuo.net/document/fzUc3EPYawcK) | [https://www.quzuo.net/document/fzUc3EPYawcK](https://www.quzuo.net/document/fzUc3EPYawcK) |
+| 89 | [etcd 高写入场景性能优化（客户端批量 / 并发控制 / lease 复用）](https://www.quzuo.net/document/qrYzsMsHIzro) | [https://www.quzuo.net/document/qrYzsMsHIzro](https://www.quzuo.net/document/qrYzsMsHIzro) |
+| 90 | [etcd 鲁棒性测试与一致性校验详解](https://www.quzuo.net/document/RHE0M5o9GKXm) | [https://www.quzuo.net/document/RHE0M5o9GKXm](https://www.quzuo.net/document/RHE0M5o9GKXm) |
+| 91 | [etcd-operator 工作组与新 Operator 生态详解](https://www.quzuo.net/document/b4hHIuDqXapR) | [https://www.quzuo.net/document/b4hHIuDqXapR](https://www.quzuo.net/document/b4hHIuDqXapR) |
+| 92 | [etcdctl check 内置集群巡检实战](https://www.quzuo.net/document/nSpeGBuJthBZ) | [https://www.quzuo.net/document/nSpeGBuJthBZ](https://www.quzuo.net/document/nSpeGBuJthBZ) |
+| 93 | [etcdctl make-mirror 跨集群数据镜像实战](https://www.quzuo.net/document/ARXqt1BLjL9K) | [https://www.quzuo.net/document/ARXqt1BLjL9K](https://www.quzuo.net/document/ARXqt1BLjL9K) |
+| 94 | [etcdctl v3 全命令详解](https://www.quzuo.net/document/Rvv58qqe4DqK) | [https://www.quzuo.net/document/Rvv58qqe4DqK](https://www.quzuo.net/document/Rvv58qqe4DqK) |
+| 95 | [etcdutl snapshot 与数据目录工具详解](https://www.quzuo.net/document/RAMcz8ekwFCq) | [https://www.quzuo.net/document/RAMcz8ekwFCq](https://www.quzuo.net/document/RAMcz8ekwFCq) |
 
 [← 返回文档总览](../README.md)

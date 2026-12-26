@@ -4,34 +4,34 @@
 
 | # | 技术文档 | 在线地址 |
 |---|---|---|
-| 1 | [Azure SQL Edge 边缘部署探索（渠道现状与能力边界实测）](https://www.quzuo.net/document/q6ltYOV7XfbD) | [https://www.quzuo.net/document/q6ltYOV7XfbD](https://www.quzuo.net/document/q6ltYOV7XfbD) |
-| 2 | [First Responder Kit（sp_Blitz 系列）安装与巡检实战](https://www.quzuo.net/document/YBAC6fsAUWmR) | [https://www.quzuo.net/document/YBAC6fsAUWmR](https://www.quzuo.net/document/YBAC6fsAUWmR) |
-| 3 | [Rocky Linux 9 安装 SQL Server 2022 指南](https://www.quzuo.net/document/1Qs8ZMU1P5nU) | [https://www.quzuo.net/document/1Qs8ZMU1P5nU](https://www.quzuo.net/document/1Qs8ZMU1P5nU) |
-| 4 | [SQL Server 2019 到 2022 升级实战（就地与并行迁移对比）](https://www.quzuo.net/document/4Zw8m9hK5xbO) | [https://www.quzuo.net/document/4Zw8m9hK5xbO](https://www.quzuo.net/document/4Zw8m9hK5xbO) |
-| 5 | [SQL Server 2022 AG 只读路由与读写分离负载均衡实战](https://www.quzuo.net/document/z1CIbW3qDNu2) | [https://www.quzuo.net/document/z1CIbW3qDNu2](https://www.quzuo.net/document/z1CIbW3qDNu2) |
-| 6 | [SQL Server 2022 Always Encrypted 与 TDE 透明数据加密实战](https://www.quzuo.net/document/Xt9A9mJHkIhI) | [https://www.quzuo.net/document/Xt9A9mJHkIhI](https://www.quzuo.net/document/Xt9A9mJHkIhI) |
-| 7 | [SQL Server 2022 Always On 可用性组部署实战](https://www.quzuo.net/document/GM8mn6eRfROt) | [https://www.quzuo.net/document/GM8mn6eRfROt](https://www.quzuo.net/document/GM8mn6eRfROt) |
-| 8 | [SQL Server 2022 BACKUP ENCRYPTION 备份加密实战（算法选择与密钥管理）](https://www.quzuo.net/document/EtkiJa24fpnj) | [https://www.quzuo.net/document/EtkiJa24fpnj](https://www.quzuo.net/document/EtkiJa24fpnj) |
-| 9 | [SQL Server 2022 BULK INSERT 与 OPENROWSET(BULK) 服务器端批量导入实战](https://www.quzuo.net/document/lRHsylbqCCIF) | [https://www.quzuo.net/document/lRHsylbqCCIF](https://www.quzuo.net/document/lRHsylbqCCIF) |
-| 10 | [SQL Server 2022 Change Data Capture（CDC）部署与增量订阅实战](https://www.quzuo.net/document/GbITLJtAExEX) | [https://www.quzuo.net/document/GbITLJtAExEX](https://www.quzuo.net/document/GbITLJtAExEX) |
-| 11 | [SQL Server 2022 Change Tracking与CDC选型实战](https://www.quzuo.net/document/hdevL4iwDuwL) | [https://www.quzuo.net/document/hdevL4iwDuwL](https://www.quzuo.net/document/hdevL4iwDuwL) |
-| 12 | [SQL Server 2022 DBCC CHECKDB 一致性检查与修复决策树实战](https://www.quzuo.net/document/a9IdVUxkDl1A) | [https://www.quzuo.net/document/a9IdVUxkDl1A](https://www.quzuo.net/document/a9IdVUxkDl1A) |
-| 13 | [SQL Server 2022 Docker Compose 部署指南](https://www.quzuo.net/document/Fl9HBxeGXMbO) | [https://www.quzuo.net/document/Fl9HBxeGXMbO](https://www.quzuo.net/document/Fl9HBxeGXMbO) |
-| 14 | [SQL Server 2022 HikariCP 连接池配置与调优实战](https://www.quzuo.net/document/rPowTgaIc4Yc) | [https://www.quzuo.net/document/rPowTgaIc4Yc](https://www.quzuo.net/document/rPowTgaIc4Yc) |
-| 15 | [SQL Server 2022 In-Memory OLTP 内存优化表实战（SCHEMA_AND_DATA 持久化/本机编译存储过程/工作流加速）](https://www.quzuo.net/document/er2A6nSLm5iY) | [https://www.quzuo.net/document/er2A6nSLm5iY](https://www.quzuo.net/document/er2A6nSLm5iY) |
-| 16 | [SQL Server 2022 JSON 数据类型与函数实战（OPENJSON/FOR JSON）](https://www.quzuo.net/document/dKDKgiJsBhEj) | [https://www.quzuo.net/document/dKDKgiJsBhEj](https://www.quzuo.net/document/dKDKgiJsBhEj) |
-| 17 | [SQL Server 2022 Linux Pacemaker 集群与 AG 自动故障转移实战](https://www.quzuo.net/document/0T6P9t7cQj3S) | [https://www.quzuo.net/document/0T6P9t7cQj3S](https://www.quzuo.net/document/0T6P9t7cQj3S) |
-| 18 | [SQL Server 2022 Machine Learning Services 库内 Python/R 执行实战（external script/安全配置）](https://www.quzuo.net/document/HAwPQvADPZva) | [https://www.quzuo.net/document/HAwPQvADPZva](https://www.quzuo.net/document/HAwPQvADPZva) |
-| 19 | [SQL Server 2022 Microsoft Entra ID（Azure AD）认证实战与 Linux 边界](https://www.quzuo.net/document/x5sOuA48UFzn) | [https://www.quzuo.net/document/x5sOuA48UFzn](https://www.quzuo.net/document/x5sOuA48UFzn) |
-| 20 | [SQL Server 2022 PolyBase 与外部表异构数据查询实战](https://www.quzuo.net/document/01VmWCmqnGHE) | [https://www.quzuo.net/document/01VmWCmqnGHE](https://www.quzuo.net/document/01VmWCmqnGHE) |
-| 21 | [SQL Server 2022 Query Store 回归查询识别与计划强制实战](https://www.quzuo.net/document/c2wYQAC7S15B) | [https://www.quzuo.net/document/c2wYQAC7S15B](https://www.quzuo.net/document/c2wYQAC7S15B) |
-| 22 | [SQL Server 2022 RCSI 行版本乐观并发实战](https://www.quzuo.net/document/EY9EJFaeUsIp) | [https://www.quzuo.net/document/EY9EJFaeUsIp](https://www.quzuo.net/document/EY9EJFaeUsIp) |
-| 23 | [SQL Server 2022 Resource Governor 资源治理实战（工作负载组 CPU/内存/IO 限流，Enterprise）](https://www.quzuo.net/document/Sqjdrw8Ql1Vw) | [https://www.quzuo.net/document/Sqjdrw8Ql1Vw](https://www.quzuo.net/document/Sqjdrw8Ql1Vw) |
-| 24 | [SQL Server 2022 SQL Server Agent 作业调度与告警体系实战](https://www.quzuo.net/document/Db7FwNxkibYx) | [https://www.quzuo.net/document/Db7FwNxkibYx](https://www.quzuo.net/document/Db7FwNxkibYx) |
-| 25 | [SQL Server 2022 SQL Server Audit 审计配置与取证实战](https://www.quzuo.net/document/PPe1BOSXGtsT) | [https://www.quzuo.net/document/PPe1BOSXGtsT](https://www.quzuo.net/document/PPe1BOSXGtsT) |
-| 26 | [SQL Server 2022 Service Broker 异步消息队列实战（对话/队列/activation，库内消息中间件）](https://www.quzuo.net/document/d1kK1sBtOr3z) | [https://www.quzuo.net/document/d1kK1sBtOr3z](https://www.quzuo.net/document/d1kK1sBtOr3z) |
-| 27 | [SQL Server 2022 T-SQL 窗口函数与 CTE 实战](https://www.quzuo.net/document/yLQ7TvxqNWjH) | [https://www.quzuo.net/document/yLQ7TvxqNWjH](https://www.quzuo.net/document/yLQ7TvxqNWjH) |
-| 28 | [SQL Server 2022 TLS 传输加密配置实战](https://www.quzuo.net/document/uqI4z5QQbrPV) | [https://www.quzuo.net/document/uqI4z5QQbrPV](https://www.quzuo.net/document/uqI4z5QQbrPV) |
+| 1 | [SQL Server 2019 Ubuntu 20.04 安装指南](https://www.quzuo.net/document/bRLRbWBLiKtg) | [https://www.quzuo.net/document/bRLRbWBLiKtg](https://www.quzuo.net/document/bRLRbWBLiKtg) |
+| 2 | [SQL Server 2019 到 2022 升级实战（就地与并行迁移对比）](https://www.quzuo.net/document/4Zw8m9hK5xbO) | [https://www.quzuo.net/document/4Zw8m9hK5xbO](https://www.quzuo.net/document/4Zw8m9hK5xbO) |
+| 3 | [SQL Server 2022 AG 只读路由与读写分离负载均衡实战](https://www.quzuo.net/document/z1CIbW3qDNu2) | [https://www.quzuo.net/document/z1CIbW3qDNu2](https://www.quzuo.net/document/z1CIbW3qDNu2) |
+| 4 | [SQL Server 2022 Always Encrypted 与 TDE 透明数据加密实战](https://www.quzuo.net/document/Xt9A9mJHkIhI) | [https://www.quzuo.net/document/Xt9A9mJHkIhI](https://www.quzuo.net/document/Xt9A9mJHkIhI) |
+| 5 | [SQL Server 2022 Always On 可用性组部署实战](https://www.quzuo.net/document/GM8mn6eRfROt) | [https://www.quzuo.net/document/GM8mn6eRfROt](https://www.quzuo.net/document/GM8mn6eRfROt) |
+| 6 | [SQL Server 2022 BACKUP ENCRYPTION 备份加密实战（算法选择与密钥管理）](https://www.quzuo.net/document/EtkiJa24fpnj) | [https://www.quzuo.net/document/EtkiJa24fpnj](https://www.quzuo.net/document/EtkiJa24fpnj) |
+| 7 | [SQL Server 2022 BULK INSERT 与 OPENROWSET(BULK) 服务器端批量导入实战](https://www.quzuo.net/document/lRHsylbqCCIF) | [https://www.quzuo.net/document/lRHsylbqCCIF](https://www.quzuo.net/document/lRHsylbqCCIF) |
+| 8 | [SQL Server 2022 Change Data Capture（CDC）部署与增量订阅实战](https://www.quzuo.net/document/GbITLJtAExEX) | [https://www.quzuo.net/document/GbITLJtAExEX](https://www.quzuo.net/document/GbITLJtAExEX) |
+| 9 | [SQL Server 2022 Change Tracking与CDC选型实战](https://www.quzuo.net/document/hdevL4iwDuwL) | [https://www.quzuo.net/document/hdevL4iwDuwL](https://www.quzuo.net/document/hdevL4iwDuwL) |
+| 10 | [SQL Server 2022 DBCC CHECKDB 一致性检查与修复决策树实战](https://www.quzuo.net/document/a9IdVUxkDl1A) | [https://www.quzuo.net/document/a9IdVUxkDl1A](https://www.quzuo.net/document/a9IdVUxkDl1A) |
+| 11 | [SQL Server 2022 Docker Compose 部署指南](https://www.quzuo.net/document/Fl9HBxeGXMbO) | [https://www.quzuo.net/document/Fl9HBxeGXMbO](https://www.quzuo.net/document/Fl9HBxeGXMbO) |
+| 12 | [SQL Server 2022 HikariCP 连接池配置与调优实战](https://www.quzuo.net/document/rPowTgaIc4Yc) | [https://www.quzuo.net/document/rPowTgaIc4Yc](https://www.quzuo.net/document/rPowTgaIc4Yc) |
+| 13 | [SQL Server 2022 In-Memory OLTP 内存优化表实战（SCHEMA_AND_DATA 持久化/本机编译存储过程/工作流加速）](https://www.quzuo.net/document/er2A6nSLm5iY) | [https://www.quzuo.net/document/er2A6nSLm5iY](https://www.quzuo.net/document/er2A6nSLm5iY) |
+| 14 | [SQL Server 2022 JSON 数据类型与函数实战（OPENJSON/FOR JSON）](https://www.quzuo.net/document/dKDKgiJsBhEj) | [https://www.quzuo.net/document/dKDKgiJsBhEj](https://www.quzuo.net/document/dKDKgiJsBhEj) |
+| 15 | [SQL Server 2022 Linux Pacemaker 集群与 AG 自动故障转移实战](https://www.quzuo.net/document/0T6P9t7cQj3S) | [https://www.quzuo.net/document/0T6P9t7cQj3S](https://www.quzuo.net/document/0T6P9t7cQj3S) |
+| 16 | [SQL Server 2022 Machine Learning Services 库内 Python/R 执行实战（external script/安全配置）](https://www.quzuo.net/document/HAwPQvADPZva) | [https://www.quzuo.net/document/HAwPQvADPZva](https://www.quzuo.net/document/HAwPQvADPZva) |
+| 17 | [SQL Server 2022 Microsoft Entra ID（Azure AD）认证实战与 Linux 边界](https://www.quzuo.net/document/x5sOuA48UFzn) | [https://www.quzuo.net/document/x5sOuA48UFzn](https://www.quzuo.net/document/x5sOuA48UFzn) |
+| 18 | [SQL Server 2022 PolyBase 与外部表异构数据查询实战](https://www.quzuo.net/document/01VmWCmqnGHE) | [https://www.quzuo.net/document/01VmWCmqnGHE](https://www.quzuo.net/document/01VmWCmqnGHE) |
+| 19 | [SQL Server 2022 Query Store 回归查询识别与计划强制实战](https://www.quzuo.net/document/c2wYQAC7S15B) | [https://www.quzuo.net/document/c2wYQAC7S15B](https://www.quzuo.net/document/c2wYQAC7S15B) |
+| 20 | [SQL Server 2022 RCSI 行版本乐观并发实战](https://www.quzuo.net/document/EY9EJFaeUsIp) | [https://www.quzuo.net/document/EY9EJFaeUsIp](https://www.quzuo.net/document/EY9EJFaeUsIp) |
+| 21 | [SQL Server 2022 Resource Governor 资源治理实战（工作负载组 CPU/内存/IO 限流，Enterprise）](https://www.quzuo.net/document/Sqjdrw8Ql1Vw) | [https://www.quzuo.net/document/Sqjdrw8Ql1Vw](https://www.quzuo.net/document/Sqjdrw8Ql1Vw) |
+| 22 | [SQL Server 2022 Rocky Linux 9 安装指南](https://www.quzuo.net/document/1Qs8ZMU1P5nU) | [https://www.quzuo.net/document/1Qs8ZMU1P5nU](https://www.quzuo.net/document/1Qs8ZMU1P5nU) |
+| 23 | [SQL Server 2022 SQL Server Agent 作业调度与告警体系实战](https://www.quzuo.net/document/Db7FwNxkibYx) | [https://www.quzuo.net/document/Db7FwNxkibYx](https://www.quzuo.net/document/Db7FwNxkibYx) |
+| 24 | [SQL Server 2022 SQL Server Audit 审计配置与取证实战](https://www.quzuo.net/document/PPe1BOSXGtsT) | [https://www.quzuo.net/document/PPe1BOSXGtsT](https://www.quzuo.net/document/PPe1BOSXGtsT) |
+| 25 | [SQL Server 2022 Service Broker 异步消息队列实战（对话/队列/activation，库内消息中间件）](https://www.quzuo.net/document/d1kK1sBtOr3z) | [https://www.quzuo.net/document/d1kK1sBtOr3z](https://www.quzuo.net/document/d1kK1sBtOr3z) |
+| 26 | [SQL Server 2022 T-SQL 窗口函数与 CTE 实战](https://www.quzuo.net/document/yLQ7TvxqNWjH) | [https://www.quzuo.net/document/yLQ7TvxqNWjH](https://www.quzuo.net/document/yLQ7TvxqNWjH) |
+| 27 | [SQL Server 2022 TLS 传输加密配置实战](https://www.quzuo.net/document/uqI4z5QQbrPV) | [https://www.quzuo.net/document/uqI4z5QQbrPV](https://www.quzuo.net/document/uqI4z5QQbrPV) |
+| 28 | [SQL Server 2022 Ubuntu 24.04 安装指南](https://www.quzuo.net/document/7b1LDMudGY9h) | [https://www.quzuo.net/document/7b1LDMudGY9h](https://www.quzuo.net/document/7b1LDMudGY9h) |
 | 29 | [SQL Server 2022 bcp 批量导入导出命令详解与生产实践](https://www.quzuo.net/document/Cb40gsfvZEyu) | [https://www.quzuo.net/document/Cb40gsfvZEyu](https://www.quzuo.net/document/Cb40gsfvZEyu) |
 | 30 | [SQL Server 2022 master 数据库损坏与重建恢复实战](https://www.quzuo.net/document/XZcm0DoX1Z0f) | [https://www.quzuo.net/document/XZcm0DoX1Z0f](https://www.quzuo.net/document/XZcm0DoX1Z0f) |
 | 31 | [SQL Server 2022 mssql-conf（Linux）配置项详解实战](https://www.quzuo.net/document/KITbqGSYTvWE) | [https://www.quzuo.net/document/KITbqGSYTvWE](https://www.quzuo.net/document/KITbqGSYTvWE) |
@@ -91,20 +91,20 @@
 | 85 | [SQL Server 2025 原生 JSON 类型与 JSON INDEX 深潜实战](https://www.quzuo.net/document/u81deQc2E8MS) | [https://www.quzuo.net/document/u81deQc2E8MS](https://www.quzuo.net/document/u81deQc2E8MS) |
 | 86 | [SQL Server 2025 向量索引（DiskANN）与 VECTOR_SEARCH 预览实测](https://www.quzuo.net/document/UeFdoXqhWuhj) | [https://www.quzuo.net/document/UeFdoXqhWuhj](https://www.quzuo.net/document/UeFdoXqhWuhj) |
 | 87 | [SQL Server 2025 新特性实战](https://www.quzuo.net/document/2ScA2IZ6mD2P) | [https://www.quzuo.net/document/2ScA2IZ6mD2P](https://www.quzuo.net/document/2ScA2IZ6mD2P) |
-| 88 | [SQL Server JDBC驱动参数与超时配置最佳实践](https://www.quzuo.net/document/h82uYrlsZWN4) | [https://www.quzuo.net/document/h82uYrlsZWN4](https://www.quzuo.net/document/h82uYrlsZWN4) |
-| 89 | [SQL Server Windows → Linux 跨平台迁移实战（备份还原与兼容性）](https://www.quzuo.net/document/52QCYKpL89pb) | [https://www.quzuo.net/document/52QCYKpL89pb](https://www.quzuo.net/document/52QCYKpL89pb) |
-| 90 | [SQL Server dbatools PowerShell 自动化运维实战](https://www.quzuo.net/document/eWJccyvBgY5B) | [https://www.quzuo.net/document/eWJccyvBgY5B](https://www.quzuo.net/document/eWJccyvBgY5B) |
-| 91 | [SQL Server on Linux 与 Windows 差异对比与选型指南](https://www.quzuo.net/document/KWnnYCFrt0jU) | [https://www.quzuo.net/document/KWnnYCFrt0jU](https://www.quzuo.net/document/KWnnYCFrt0jU) |
-| 92 | [SQL Server vs Azure SQL Database 差异与上云选型](https://www.quzuo.net/document/uI8gH50ugTJq) | [https://www.quzuo.net/document/uI8gH50ugTJq](https://www.quzuo.net/document/uI8gH50ugTJq) |
-| 93 | [SQL Server vs MySQL / PostgreSQL 选型对比（从 SQL Server 视角）](https://www.quzuo.net/document/rJepJYOYPOZX) | [https://www.quzuo.net/document/rJepJYOYPOZX](https://www.quzuo.net/document/rJepJYOYPOZX) |
-| 94 | [SQL Server 多实例 Docker Compose 部署（AG 实验环境）](https://www.quzuo.net/document/Y1ahvbT9ALFc) | [https://www.quzuo.net/document/Y1ahvbT9ALFc](https://www.quzuo.net/document/Y1ahvbT9ALFc) |
-| 95 | [SQL Server 官方 Docker 镜像使用与最佳实践](https://www.quzuo.net/document/egSwOJVPwqz5) | [https://www.quzuo.net/document/egSwOJVPwqz5](https://www.quzuo.net/document/egSwOJVPwqz5) |
-| 96 | [SQL Server 版本与 editions 选型指南（2019/2022 Standard/Enterprise/Express）](https://www.quzuo.net/document/VESwqk9FoMEL) | [https://www.quzuo.net/document/VESwqk9FoMEL](https://www.quzuo.net/document/VESwqk9FoMEL) |
-| 97 | [Ubuntu 20.04 安装 SQL Server 2019 指南](https://www.quzuo.net/document/bRLRbWBLiKtg) | [https://www.quzuo.net/document/bRLRbWBLiKtg](https://www.quzuo.net/document/bRLRbWBLiKtg) |
-| 98 | [Ubuntu 24.04 安装 SQL Server 2022](https://www.quzuo.net/document/7b1LDMudGY9h) | [https://www.quzuo.net/document/7b1LDMudGY9h](https://www.quzuo.net/document/7b1LDMudGY9h) |
-| 99 | [mssql-tools18（sqlcmd/bcp）与 ODBC 驱动安装配置指南](https://www.quzuo.net/document/iAQ78oPaRNJN) | [https://www.quzuo.net/document/iAQ78oPaRNJN](https://www.quzuo.net/document/iAQ78oPaRNJN) |
-| 100 | [sp_WhoIsActive 活动会话诊断实战](https://www.quzuo.net/document/wb0XVC8Xc3GO) | [https://www.quzuo.net/document/wb0XVC8Xc3GO](https://www.quzuo.net/document/wb0XVC8Xc3GO) |
-| 101 | [sql_exporter + Prometheus 监控告警实战](https://www.quzuo.net/document/7RFyvUrVAwfI) | [https://www.quzuo.net/document/7RFyvUrVAwfI](https://www.quzuo.net/document/7RFyvUrVAwfI) |
-| 102 | [sqlcmd 命令详解与生产实践（mssql-tools18）](https://www.quzuo.net/document/BJiXIQtcbdKT) | [https://www.quzuo.net/document/BJiXIQtcbdKT](https://www.quzuo.net/document/BJiXIQtcbdKT) |
+| 88 | [SQL Server Azure SQL Edge 边缘部署探索（渠道现状与能力边界实测）](https://www.quzuo.net/document/q6ltYOV7XfbD) | [https://www.quzuo.net/document/q6ltYOV7XfbD](https://www.quzuo.net/document/q6ltYOV7XfbD) |
+| 89 | [SQL Server First Responder Kit（sp_Blitz 系列）安装与巡检实战](https://www.quzuo.net/document/YBAC6fsAUWmR) | [https://www.quzuo.net/document/YBAC6fsAUWmR](https://www.quzuo.net/document/YBAC6fsAUWmR) |
+| 90 | [SQL Server JDBC驱动参数与超时配置最佳实践](https://www.quzuo.net/document/h82uYrlsZWN4) | [https://www.quzuo.net/document/h82uYrlsZWN4](https://www.quzuo.net/document/h82uYrlsZWN4) |
+| 91 | [SQL Server Windows → Linux 跨平台迁移实战（备份还原与兼容性）](https://www.quzuo.net/document/52QCYKpL89pb) | [https://www.quzuo.net/document/52QCYKpL89pb](https://www.quzuo.net/document/52QCYKpL89pb) |
+| 92 | [SQL Server dbatools PowerShell 自动化运维实战](https://www.quzuo.net/document/eWJccyvBgY5B) | [https://www.quzuo.net/document/eWJccyvBgY5B](https://www.quzuo.net/document/eWJccyvBgY5B) |
+| 93 | [SQL Server mssql-tools18（sqlcmd／bcp）与 ODBC 驱动安装配置指南](https://www.quzuo.net/document/iAQ78oPaRNJN) | [https://www.quzuo.net/document/iAQ78oPaRNJN](https://www.quzuo.net/document/iAQ78oPaRNJN) |
+| 94 | [SQL Server on Linux 与 Windows 差异对比与选型指南](https://www.quzuo.net/document/KWnnYCFrt0jU) | [https://www.quzuo.net/document/KWnnYCFrt0jU](https://www.quzuo.net/document/KWnnYCFrt0jU) |
+| 95 | [SQL Server sp_WhoIsActive 活动会话诊断实战](https://www.quzuo.net/document/wb0XVC8Xc3GO) | [https://www.quzuo.net/document/wb0XVC8Xc3GO](https://www.quzuo.net/document/wb0XVC8Xc3GO) |
+| 96 | [SQL Server sql_exporter + Prometheus 监控告警实战](https://www.quzuo.net/document/7RFyvUrVAwfI) | [https://www.quzuo.net/document/7RFyvUrVAwfI](https://www.quzuo.net/document/7RFyvUrVAwfI) |
+| 97 | [SQL Server sqlcmd 命令详解与生产实践（mssql-tools18）](https://www.quzuo.net/document/BJiXIQtcbdKT) | [https://www.quzuo.net/document/BJiXIQtcbdKT](https://www.quzuo.net/document/BJiXIQtcbdKT) |
+| 98 | [SQL Server vs Azure SQL Database 差异与上云选型](https://www.quzuo.net/document/uI8gH50ugTJq) | [https://www.quzuo.net/document/uI8gH50ugTJq](https://www.quzuo.net/document/uI8gH50ugTJq) |
+| 99 | [SQL Server vs MySQL / PostgreSQL 选型对比（从 SQL Server 视角）](https://www.quzuo.net/document/rJepJYOYPOZX) | [https://www.quzuo.net/document/rJepJYOYPOZX](https://www.quzuo.net/document/rJepJYOYPOZX) |
+| 100 | [SQL Server 多实例 Docker Compose 部署（AG 实验环境）](https://www.quzuo.net/document/Y1ahvbT9ALFc) | [https://www.quzuo.net/document/Y1ahvbT9ALFc](https://www.quzuo.net/document/Y1ahvbT9ALFc) |
+| 101 | [SQL Server 官方 Docker 镜像使用与最佳实践](https://www.quzuo.net/document/egSwOJVPwqz5) | [https://www.quzuo.net/document/egSwOJVPwqz5](https://www.quzuo.net/document/egSwOJVPwqz5) |
+| 102 | [SQL Server 版本与 editions 选型指南（2019/2022 Standard/Enterprise/Express）](https://www.quzuo.net/document/VESwqk9FoMEL) | [https://www.quzuo.net/document/VESwqk9FoMEL](https://www.quzuo.net/document/VESwqk9FoMEL) |
 
 [← 返回文档总览](../README.md)

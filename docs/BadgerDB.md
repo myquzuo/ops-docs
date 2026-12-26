@@ -70,8 +70,8 @@
 | 64 | [BadgerDB 4 静态数据加密方案实战](https://www.quzuo.net/document/eQ4CNFUPmG47) | [https://www.quzuo.net/document/eQ4CNFUPmG47](https://www.quzuo.net/document/eQ4CNFUPmG47) |
 | 65 | [BadgerDB 4.9 LSM 结构与 Value Log 键值分离剖析](https://www.quzuo.net/document/grLv6VGUwzfh) | [https://www.quzuo.net/document/grLv6VGUwzfh](https://www.quzuo.net/document/grLv6VGUwzfh) |
 | 66 | [BadgerDB 4.9.6 介绍与选型指南](https://www.quzuo.net/document/vZyTFt7MBovX) | [https://www.quzuo.net/document/vZyTFt7MBovX](https://www.quzuo.net/document/vZyTFt7MBovX) |
-| 67 | [BadgerDB v3 升级 v4 实战（兼容性验证与回滚）](https://www.quzuo.net/document/DS9HUZWqpMCI) | [https://www.quzuo.net/document/DS9HUZWqpMCI](https://www.quzuo.net/document/DS9HUZWqpMCI) |
-| 68 | [BadgerDB wasm 与 ARM 交叉编译探索](https://www.quzuo.net/document/2ysnhSFAMaGd) | [https://www.quzuo.net/document/2ysnhSFAMaGd](https://www.quzuo.net/document/2ysnhSFAMaGd) |
-| 69 | [bbolt 介绍与选型指南](https://www.quzuo.net/document/qAXo5mjQIWqM) | [https://www.quzuo.net/document/qAXo5mjQIWqM](https://www.quzuo.net/document/qAXo5mjQIWqM) |
+| 67 | [BadgerDB bbolt 介绍与选型指南](https://www.quzuo.net/document/qAXo5mjQIWqM) | [https://www.quzuo.net/document/qAXo5mjQIWqM](https://www.quzuo.net/document/qAXo5mjQIWqM) |
+| 68 | [BadgerDB v3 升级 v4 实战（兼容性验证与回滚）](https://www.quzuo.net/document/DS9HUZWqpMCI) | [https://www.quzuo.net/document/DS9HUZWqpMCI](https://www.quzuo.net/document/DS9HUZWqpMCI) |
+| 69 | [BadgerDB wasm 与 ARM 交叉编译探索](https://www.quzuo.net/document/2ysnhSFAMaGd) | [https://www.quzuo.net/document/2ysnhSFAMaGd](https://www.quzuo.net/document/2ysnhSFAMaGd) |
 
 [← 返回文档总览](../README.md)

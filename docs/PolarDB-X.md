@@ -4,39 +4,39 @@
 
 | # | 技术文档 | 在线地址 |
 |---|---|---|
-| 1 | [CentOS 8 安装 PolarDB-X 指南](https://www.quzuo.net/document/9jO5XvXWoE0S) | [https://www.quzuo.net/document/9jO5XvXWoE0S](https://www.quzuo.net/document/9jO5XvXWoE0S) |
-| 2 | [DBLE → PolarDB-X 迁移实战](https://www.quzuo.net/document/d0Rv5LfKdw8Z) | [https://www.quzuo.net/document/d0Rv5LfKdw8Z](https://www.quzuo.net/document/d0Rv5LfKdw8Z) |
-| 3 | [MySQL → PolarDB-X 迁移实战](https://www.quzuo.net/document/zdyHV1Remxi8) | [https://www.quzuo.net/document/zdyHV1Remxi8](https://www.quzuo.net/document/zdyHV1Remxi8) |
-| 4 | [PolarDB-X 2.6 介绍与选型指南](https://www.quzuo.net/document/rtNKtctXMrgj) | [https://www.quzuo.net/document/rtNKtctXMrgj](https://www.quzuo.net/document/rtNKtctXMrgj) |
-| 5 | [PolarDB-X 5.4 DRDS 到 AUTO 模式升级迁移实战](https://www.quzuo.net/document/Yw9fzsINMGkw) | [https://www.quzuo.net/document/Yw9fzsINMGkw](https://www.quzuo.net/document/Yw9fzsINMGkw) |
-| 6 | [PolarDB-X CDC binlog 增量备份与时点恢复](https://www.quzuo.net/document/ziyWbBiUzKxQ) | [https://www.quzuo.net/document/ziyWbBiUzKxQ](https://www.quzuo.net/document/ziyWbBiUzKxQ) |
-| 7 | [PolarDB-X CDC 复制参数详解](https://www.quzuo.net/document/31rR4Wmzo9pj) | [https://www.quzuo.net/document/31rR4Wmzo9pj](https://www.quzuo.net/document/31rR4Wmzo9pj) |
-| 8 | [PolarDB-X CDC 组件介绍与选型指南](https://www.quzuo.net/document/KLBFSh0CsKHv) | [https://www.quzuo.net/document/KLBFSh0CsKHv](https://www.quzuo.net/document/KLBFSh0CsKHv) |
-| 9 | [PolarDB-X CDC 部署与 binlog 兼容运维实战](https://www.quzuo.net/document/LRRaMOVALNqD) | [https://www.quzuo.net/document/LRRaMOVALNqD](https://www.quzuo.net/document/LRRaMOVALNqD) |
-| 10 | [PolarDB-X CDC 链路延迟与中断排查](https://www.quzuo.net/document/lEx0Xejn3gGr) | [https://www.quzuo.net/document/lEx0Xejn3gGr](https://www.quzuo.net/document/lEx0Xejn3gGr) |
-| 11 | [PolarDB-X CN 层参数详解（连接与执行引擎）](https://www.quzuo.net/document/6HG5cicm29Fm) | [https://www.quzuo.net/document/6HG5cicm29Fm](https://www.quzuo.net/document/6HG5cicm29Fm) |
-| 12 | [PolarDB-X CN/DN/CDC 核心指标与告警阈值实战](https://www.quzuo.net/document/gn7QeMlGpoVh) | [https://www.quzuo.net/document/gn7QeMlGpoVh](https://www.quzuo.net/document/gn7QeMlGpoVh) |
-| 13 | [PolarDB-X Columnar 列存组件部署与 OSS 存储](https://www.quzuo.net/document/pNA35NEkgtFb) | [https://www.quzuo.net/document/pNA35NEkgtFb](https://www.quzuo.net/document/pNA35NEkgtFb) |
-| 14 | [PolarDB-X DBS 备份集成与备份自动化演练](https://www.quzuo.net/document/GGw0sIPBKY3g) | [https://www.quzuo.net/document/GGw0sIPBKY3g](https://www.quzuo.net/document/GGw0sIPBKY3g) |
-| 15 | [PolarDB-X DDL 作业控制实战](https://www.quzuo.net/document/VHixQ5LO3VuL) | [https://www.quzuo.net/document/VHixQ5LO3VuL](https://www.quzuo.net/document/VHixQ5LO3VuL) |
-| 16 | [PolarDB-X DN 主备 X-Paxos 共识复制实战](https://www.quzuo.net/document/uP6NePHGzKRC) | [https://www.quzuo.net/document/uP6NePHGzKRC](https://www.quzuo.net/document/uP6NePHGzKRC) |
-| 17 | [PolarDB-X DN/GMS 生产参数模板](https://www.quzuo.net/document/zHEble4nQciu) | [https://www.quzuo.net/document/zHEble4nQciu](https://www.quzuo.net/document/zHEble4nQciu) |
-| 18 | [PolarDB-X Docker Compose 部署指南](https://www.quzuo.net/document/n09YprttpVuL) | [https://www.quzuo.net/document/n09YprttpVuL](https://www.quzuo.net/document/n09YprttpVuL) |
-| 19 | [PolarDB-X EXPLAIN 执行计划命令详解](https://www.quzuo.net/document/8rTpnmcZKyED) | [https://www.quzuo.net/document/8rTpnmcZKyED](https://www.quzuo.net/document/8rTpnmcZKyED) |
-| 20 | [PolarDB-X GMS／MetaDB 原理详解](https://www.quzuo.net/document/r7hpg5jPMYWs) | [https://www.quzuo.net/document/r7hpg5jPMYWs](https://www.quzuo.net/document/r7hpg5jPMYWs) |
-| 21 | [PolarDB-X GMS／MetaDB 运维实战](https://www.quzuo.net/document/gSjWE0IwqQjG) | [https://www.quzuo.net/document/gSjWE0IwqQjG](https://www.quzuo.net/document/gSjWE0IwqQjG) |
-| 22 | [PolarDB-X JDBC / MySQL 驱动兼容与连接池实战](https://www.quzuo.net/document/E6wgWxpencf6) | [https://www.quzuo.net/document/E6wgWxpencf6](https://www.quzuo.net/document/E6wgWxpencf6) |
-| 23 | [PolarDB-X MPP 加速与并行执行配置](https://www.quzuo.net/document/zUedmeNB8uq3) | [https://www.quzuo.net/document/zUedmeNB8uq3](https://www.quzuo.net/document/zUedmeNB8uq3) |
-| 24 | [PolarDB-X ORM 分片键感知设计实战](https://www.quzuo.net/document/Ao4iM9YXDgS8) | [https://www.quzuo.net/document/Ao4iM9YXDgS8](https://www.quzuo.net/document/Ao4iM9YXDgS8) |
-| 25 | [PolarDB-X Partition-Wise 执行优化](https://www.quzuo.net/document/8upV6i8ZTMhh) | [https://www.quzuo.net/document/8upV6i8ZTMhh](https://www.quzuo.net/document/8upV6i8ZTMhh) |
-| 26 | [PolarDB-X SPM 执行计划管理实战](https://www.quzuo.net/document/eVlJZIZrYLtX) | [https://www.quzuo.net/document/eVlJZIZrYLtX](https://www.quzuo.net/document/eVlJZIZrYLtX) |
-| 27 | [PolarDB-X SQL 闪回与表回收站实战](https://www.quzuo.net/document/FO6SkAnVviH9) | [https://www.quzuo.net/document/FO6SkAnVviH9](https://www.quzuo.net/document/FO6SkAnVviH9) |
-| 28 | [PolarDB-X Sequence 自增主键实践](https://www.quzuo.net/document/PfZh3v8NLUhg) | [https://www.quzuo.net/document/PfZh3v8NLUhg](https://www.quzuo.net/document/PfZh3v8NLUhg) |
-| 29 | [PolarDB-X TDDL HINT 语法实战](https://www.quzuo.net/document/C4rLYfWSk25w) | [https://www.quzuo.net/document/C4rLYfWSk25w](https://www.quzuo.net/document/C4rLYfWSk25w) |
-| 30 | [PolarDB-X TLS 传输加密与 SQL 审计配置](https://www.quzuo.net/document/WbutrqZoNIho) | [https://www.quzuo.net/document/WbutrqZoNIho](https://www.quzuo.net/document/WbutrqZoNIho) |
-| 31 | [PolarDB-X TTL 表与冷数据归档实战](https://www.quzuo.net/document/ikMn0OZdDU9V) | [https://www.quzuo.net/document/ikMn0OZdDU9V](https://www.quzuo.net/document/ikMn0OZdDU9V) |
-| 32 | [PolarDB-X V2.5 AI Function 与 HNSW 向量索引实战](https://www.quzuo.net/document/w0c9zcURgDdq) | [https://www.quzuo.net/document/w0c9zcURgDdq](https://www.quzuo.net/document/w0c9zcURgDdq) |
-| 33 | [PolarDB-X binlog 协议兼容下游同步实战（伪装 MySQL 主库）](https://www.quzuo.net/document/Q44czVuIT87u) | [https://www.quzuo.net/document/Q44czVuIT87u](https://www.quzuo.net/document/Q44czVuIT87u) |
+| 1 | [PolarDB-X 2.6 介绍与选型指南](https://www.quzuo.net/document/rtNKtctXMrgj) | [https://www.quzuo.net/document/rtNKtctXMrgj](https://www.quzuo.net/document/rtNKtctXMrgj) |
+| 2 | [PolarDB-X 5.4 DRDS 到 AUTO 模式升级迁移实战](https://www.quzuo.net/document/Yw9fzsINMGkw) | [https://www.quzuo.net/document/Yw9fzsINMGkw](https://www.quzuo.net/document/Yw9fzsINMGkw) |
+| 3 | [PolarDB-X CDC binlog 增量备份与时点恢复](https://www.quzuo.net/document/ziyWbBiUzKxQ) | [https://www.quzuo.net/document/ziyWbBiUzKxQ](https://www.quzuo.net/document/ziyWbBiUzKxQ) |
+| 4 | [PolarDB-X CDC 复制参数详解](https://www.quzuo.net/document/31rR4Wmzo9pj) | [https://www.quzuo.net/document/31rR4Wmzo9pj](https://www.quzuo.net/document/31rR4Wmzo9pj) |
+| 5 | [PolarDB-X CDC 组件介绍与选型指南](https://www.quzuo.net/document/KLBFSh0CsKHv) | [https://www.quzuo.net/document/KLBFSh0CsKHv](https://www.quzuo.net/document/KLBFSh0CsKHv) |
+| 6 | [PolarDB-X CDC 部署与 binlog 兼容运维实战](https://www.quzuo.net/document/LRRaMOVALNqD) | [https://www.quzuo.net/document/LRRaMOVALNqD](https://www.quzuo.net/document/LRRaMOVALNqD) |
+| 7 | [PolarDB-X CDC 链路延迟与中断排查](https://www.quzuo.net/document/lEx0Xejn3gGr) | [https://www.quzuo.net/document/lEx0Xejn3gGr](https://www.quzuo.net/document/lEx0Xejn3gGr) |
+| 8 | [PolarDB-X CN 层参数详解（连接与执行引擎）](https://www.quzuo.net/document/6HG5cicm29Fm) | [https://www.quzuo.net/document/6HG5cicm29Fm](https://www.quzuo.net/document/6HG5cicm29Fm) |
+| 9 | [PolarDB-X CN/DN/CDC 核心指标与告警阈值实战](https://www.quzuo.net/document/gn7QeMlGpoVh) | [https://www.quzuo.net/document/gn7QeMlGpoVh](https://www.quzuo.net/document/gn7QeMlGpoVh) |
+| 10 | [PolarDB-X CentOS 8 安装指南](https://www.quzuo.net/document/9jO5XvXWoE0S) | [https://www.quzuo.net/document/9jO5XvXWoE0S](https://www.quzuo.net/document/9jO5XvXWoE0S) |
+| 11 | [PolarDB-X Columnar 列存组件部署与 OSS 存储](https://www.quzuo.net/document/pNA35NEkgtFb) | [https://www.quzuo.net/document/pNA35NEkgtFb](https://www.quzuo.net/document/pNA35NEkgtFb) |
+| 12 | [PolarDB-X DBS 备份集成与备份自动化演练](https://www.quzuo.net/document/GGw0sIPBKY3g) | [https://www.quzuo.net/document/GGw0sIPBKY3g](https://www.quzuo.net/document/GGw0sIPBKY3g) |
+| 13 | [PolarDB-X DDL 作业控制实战](https://www.quzuo.net/document/VHixQ5LO3VuL) | [https://www.quzuo.net/document/VHixQ5LO3VuL](https://www.quzuo.net/document/VHixQ5LO3VuL) |
+| 14 | [PolarDB-X DN 主备 X-Paxos 共识复制实战](https://www.quzuo.net/document/uP6NePHGzKRC) | [https://www.quzuo.net/document/uP6NePHGzKRC](https://www.quzuo.net/document/uP6NePHGzKRC) |
+| 15 | [PolarDB-X DN/GMS 生产参数模板](https://www.quzuo.net/document/zHEble4nQciu) | [https://www.quzuo.net/document/zHEble4nQciu](https://www.quzuo.net/document/zHEble4nQciu) |
+| 16 | [PolarDB-X Docker Compose 部署指南](https://www.quzuo.net/document/n09YprttpVuL) | [https://www.quzuo.net/document/n09YprttpVuL](https://www.quzuo.net/document/n09YprttpVuL) |
+| 17 | [PolarDB-X EXPLAIN 执行计划命令详解](https://www.quzuo.net/document/8rTpnmcZKyED) | [https://www.quzuo.net/document/8rTpnmcZKyED](https://www.quzuo.net/document/8rTpnmcZKyED) |
+| 18 | [PolarDB-X GMS／MetaDB 原理详解](https://www.quzuo.net/document/r7hpg5jPMYWs) | [https://www.quzuo.net/document/r7hpg5jPMYWs](https://www.quzuo.net/document/r7hpg5jPMYWs) |
+| 19 | [PolarDB-X GMS／MetaDB 运维实战](https://www.quzuo.net/document/gSjWE0IwqQjG) | [https://www.quzuo.net/document/gSjWE0IwqQjG](https://www.quzuo.net/document/gSjWE0IwqQjG) |
+| 20 | [PolarDB-X JDBC / MySQL 驱动兼容与连接池实战](https://www.quzuo.net/document/E6wgWxpencf6) | [https://www.quzuo.net/document/E6wgWxpencf6](https://www.quzuo.net/document/E6wgWxpencf6) |
+| 21 | [PolarDB-X MPP 加速与并行执行配置](https://www.quzuo.net/document/zUedmeNB8uq3) | [https://www.quzuo.net/document/zUedmeNB8uq3](https://www.quzuo.net/document/zUedmeNB8uq3) |
+| 22 | [PolarDB-X ORM 分片键感知设计实战](https://www.quzuo.net/document/Ao4iM9YXDgS8) | [https://www.quzuo.net/document/Ao4iM9YXDgS8](https://www.quzuo.net/document/Ao4iM9YXDgS8) |
+| 23 | [PolarDB-X Partition-Wise 执行优化](https://www.quzuo.net/document/8upV6i8ZTMhh) | [https://www.quzuo.net/document/8upV6i8ZTMhh](https://www.quzuo.net/document/8upV6i8ZTMhh) |
+| 24 | [PolarDB-X SPM 执行计划管理实战](https://www.quzuo.net/document/eVlJZIZrYLtX) | [https://www.quzuo.net/document/eVlJZIZrYLtX](https://www.quzuo.net/document/eVlJZIZrYLtX) |
+| 25 | [PolarDB-X SQL 闪回与表回收站实战](https://www.quzuo.net/document/FO6SkAnVviH9) | [https://www.quzuo.net/document/FO6SkAnVviH9](https://www.quzuo.net/document/FO6SkAnVviH9) |
+| 26 | [PolarDB-X Sequence 自增主键实践](https://www.quzuo.net/document/PfZh3v8NLUhg) | [https://www.quzuo.net/document/PfZh3v8NLUhg](https://www.quzuo.net/document/PfZh3v8NLUhg) |
+| 27 | [PolarDB-X TDDL HINT 语法实战](https://www.quzuo.net/document/C4rLYfWSk25w) | [https://www.quzuo.net/document/C4rLYfWSk25w](https://www.quzuo.net/document/C4rLYfWSk25w) |
+| 28 | [PolarDB-X TLS 传输加密与 SQL 审计配置](https://www.quzuo.net/document/WbutrqZoNIho) | [https://www.quzuo.net/document/WbutrqZoNIho](https://www.quzuo.net/document/WbutrqZoNIho) |
+| 29 | [PolarDB-X TTL 表与冷数据归档实战](https://www.quzuo.net/document/ikMn0OZdDU9V) | [https://www.quzuo.net/document/ikMn0OZdDU9V](https://www.quzuo.net/document/ikMn0OZdDU9V) |
+| 30 | [PolarDB-X Ubuntu 22.04 安装指南](https://www.quzuo.net/document/PXXOVUAEgj1Z) | [https://www.quzuo.net/document/PXXOVUAEgj1Z](https://www.quzuo.net/document/PXXOVUAEgj1Z) |
+| 31 | [PolarDB-X V2.5 AI Function 与 HNSW 向量索引实战](https://www.quzuo.net/document/w0c9zcURgDdq) | [https://www.quzuo.net/document/w0c9zcURgDdq](https://www.quzuo.net/document/w0c9zcURgDdq) |
+| 32 | [PolarDB-X binlog 协议兼容下游同步实战（伪装 MySQL 主库）](https://www.quzuo.net/document/Q44czVuIT87u) | [https://www.quzuo.net/document/Q44czVuIT87u](https://www.quzuo.net/document/Q44czVuIT87u) |
+| 33 | [PolarDB-X polardbx-cluster 运维工具命令详解](https://www.quzuo.net/document/xZXqhyzvvdDn) | [https://www.quzuo.net/document/xZXqhyzvvdDn](https://www.quzuo.net/document/xZXqhyzvvdDn) |
 | 34 | [PolarDB-X vs TiDB / OceanBase 国产分布式数据库选型对比](https://www.quzuo.net/document/psNEhAObJHDc) | [https://www.quzuo.net/document/psNEhAObJHDc](https://www.quzuo.net/document/psNEhAObJHDc) |
 | 35 | [PolarDB-X → ClickHouse/Doris 实时数仓链路](https://www.quzuo.net/document/8cHLGP540lta) | [https://www.quzuo.net/document/8cHLGP540lta](https://www.quzuo.net/document/8cHLGP540lta) |
 | 36 | [PolarDB-X 三可用区与 5 副本生产部署实战](https://www.quzuo.net/document/GqcR5iD2zNUy) | [https://www.quzuo.net/document/GqcR5iD2zNUy](https://www.quzuo.net/document/GqcR5iD2zNUy) |
@@ -71,9 +71,9 @@
 | 65 | [PolarDB-X 表组与绑定表设计](https://www.quzuo.net/document/n9rkzm9M9Xb5) | [https://www.quzuo.net/document/n9rkzm9M9Xb5](https://www.quzuo.net/document/n9rkzm9M9Xb5) |
 | 66 | [PolarDB-X 账号权限体系与行列级访问控制](https://www.quzuo.net/document/qAeshinUgez0) | [https://www.quzuo.net/document/qAeshinUgez0](https://www.quzuo.net/document/qAeshinUgez0) |
 | 67 | [PolarDB-X 跨分片一致性备份与恢复](https://www.quzuo.net/document/RAyXaSdbWG7D) | [https://www.quzuo.net/document/RAyXaSdbWG7D](https://www.quzuo.net/document/RAyXaSdbWG7D) |
-| 68 | [PolarDB-X 透明分布式分区表设计指南](https://www.quzuo.net/document/Vv3LdJfcMr3b) | [https://www.quzuo.net/document/Vv3LdJfcMr3b](https://www.quzuo.net/document/Vv3LdJfcMr3b) |
-| 69 | [PolarDB-X 配置参数详解](https://www.quzuo.net/document/LnHzhGwIYlCQ) | [https://www.quzuo.net/document/LnHzhGwIYlCQ](https://www.quzuo.net/document/LnHzhGwIYlCQ) |
-| 70 | [Ubuntu 22.04 安装 PolarDB-X 指南](https://www.quzuo.net/document/PXXOVUAEgj1Z) | [https://www.quzuo.net/document/PXXOVUAEgj1Z](https://www.quzuo.net/document/PXXOVUAEgj1Z) |
-| 71 | [polardbx-cluster 运维工具命令详解](https://www.quzuo.net/document/xZXqhyzvvdDn) | [https://www.quzuo.net/document/xZXqhyzvvdDn](https://www.quzuo.net/document/xZXqhyzvvdDn) |
+| 68 | [PolarDB-X 迁移实战：DBLE → PolarDB-X](https://www.quzuo.net/document/d0Rv5LfKdw8Z) | [https://www.quzuo.net/document/d0Rv5LfKdw8Z](https://www.quzuo.net/document/d0Rv5LfKdw8Z) |
+| 69 | [PolarDB-X 迁移实战：MySQL → PolarDB-X](https://www.quzuo.net/document/zdyHV1Remxi8) | [https://www.quzuo.net/document/zdyHV1Remxi8](https://www.quzuo.net/document/zdyHV1Remxi8) |
+| 70 | [PolarDB-X 透明分布式分区表设计指南](https://www.quzuo.net/document/Vv3LdJfcMr3b) | [https://www.quzuo.net/document/Vv3LdJfcMr3b](https://www.quzuo.net/document/Vv3LdJfcMr3b) |
+| 71 | [PolarDB-X 配置参数详解](https://www.quzuo.net/document/LnHzhGwIYlCQ) | [https://www.quzuo.net/document/LnHzhGwIYlCQ](https://www.quzuo.net/document/LnHzhGwIYlCQ) |
 
 [← 返回文档总览](../README.md)
