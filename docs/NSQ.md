@@ -9,8 +9,8 @@
 | 3 | [NSQ 1.2.1 升级至 1.3.0 滚动升级实战](https://www.quzuo.net/document/rRldCOPTMDzo) | [https://www.quzuo.net/document/rRldCOPTMDzo](https://www.quzuo.net/document/rRldCOPTMDzo) |
 | 4 | [NSQ 1.3.0 Docker Compose 部署指南](https://www.quzuo.net/document/EPQjRyCzMXxx) | [https://www.quzuo.net/document/EPQjRyCzMXxx](https://www.quzuo.net/document/EPQjRyCzMXxx) |
 | 5 | [NSQ 1.3.0 Go、Java、Python 客户端生产消费实战](https://www.quzuo.net/document/6S9iBThDle6G) | [https://www.quzuo.net/document/6S9iBThDle6G](https://www.quzuo.net/document/6S9iBThDle6G) |
-| 6 | [NSQ 1.3.0 HTTP 接入与 nsq_to_http 实战](https://www.quzuo.net/document/lUmbVDC5o513) | [https://www.quzuo.net/document/lUmbVDC5o513](https://www.quzuo.net/document/lUmbVDC5o513) |
-| 7 | [NSQ 1.3.0 HTTP 接入与 nsq_to_http 实战](https://www.quzuo.net/document/pevLAyPKR72J) | [https://www.quzuo.net/document/pevLAyPKR72J](https://www.quzuo.net/document/pevLAyPKR72J) |
+| 6 | [NSQ 1.3.0 HTTP 接入与 nsq_to_http 实战](https://www.quzuo.net/document/pevLAyPKR72J) | [https://www.quzuo.net/document/pevLAyPKR72J](https://www.quzuo.net/document/pevLAyPKR72J) |
+| 7 | [NSQ 1.3.0 HTTP 接入与 nsq_to_http 实战](https://www.quzuo.net/document/lUmbVDC5o513) | [https://www.quzuo.net/document/lUmbVDC5o513](https://www.quzuo.net/document/lUmbVDC5o513) |
 | 8 | [NSQ 1.3.0 Prometheus 监控与 Grafana 面板实战](https://www.quzuo.net/document/OO65ktw6GP9i) | [https://www.quzuo.net/document/OO65ktw6GP9i](https://www.quzuo.net/document/OO65ktw6GP9i) |
 | 9 | [NSQ 1.3.0 TLS 传输加密配置指南](https://www.quzuo.net/document/A2fI12kf75gO) | [https://www.quzuo.net/document/A2fI12kf75gO](https://www.quzuo.net/document/A2fI12kf75gO) |
 | 10 | [NSQ 1.3.0 Topic 与 Channel 消息模型实战](https://www.quzuo.net/document/MiHSRlTcYgHO) | [https://www.quzuo.net/document/MiHSRlTcYgHO](https://www.quzuo.net/document/MiHSRlTcYgHO) |

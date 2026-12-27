@@ -405,6 +405,7 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [Aurora](docs/Aurora.md) | [→ 查看](docs/Aurora.md) |
 | [Authelia](docs/Authelia.md) | [→ 查看](docs/Authelia.md) |
 | [Authentik](docs/Authentik.md) | [→ 查看](docs/Authentik.md) |
+| [AutoMQ](docs/AutoMQ.md) | [→ 查看](docs/AutoMQ.md) |
 | [Automatisch](docs/Automatisch.md) | [→ 查看](docs/Automatisch.md) |
 | [Avro](docs/Avro.md) | [→ 查看](docs/Avro.md) |
 | [Azimutt](docs/Azimutt.md) | [→ 查看](docs/Azimutt.md) |
@@ -779,6 +780,7 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [Kong](docs/Kong.md) | [→ 查看](docs/Kong.md) |
 | [KrakenD](docs/KrakenD.md) | [→ 查看](docs/KrakenD.md) |
 | [Kresus](docs/Kresus.md) | [→ 查看](docs/Kresus.md) |
+| [KubeMQ](docs/KubeMQ.md) | [→ 查看](docs/KubeMQ.md) |
 | [KubeSphere](docs/KubeSphere.md) | [→ 查看](docs/KubeSphere.md) |
 | [Kubescape](docs/Kubescape.md) | [→ 查看](docs/Kubescape.md) |
 | [Kubeshark](docs/Kubeshark.md) | [→ 查看](docs/Kubeshark.md) |
@@ -868,6 +870,7 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [MeiliSearch](docs/MeiliSearch.md) | [→ 查看](docs/MeiliSearch.md) |
 | [Memcached](docs/Memcached.md) | [→ 查看](docs/Memcached.md) |
 | [Memos](docs/Memos.md) | [→ 查看](docs/Memos.md) |
+| [Memphis](docs/Memphis.md) | [→ 查看](docs/Memphis.md) |
 | [Mercure](docs/Mercure.md) | [→ 查看](docs/Mercure.md) |
 | [Mercurial](docs/Mercurial.md) | [→ 查看](docs/Mercurial.md) |
 | [MeshCentral](docs/MeshCentral.md) | [→ 查看](docs/MeshCentral.md) |
@@ -960,6 +963,7 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [OpenLDAP](docs/OpenLDAP.md) | [→ 查看](docs/OpenLDAP.md) |
 | [OpenMAIC](docs/OpenMAIC.md) | [→ 查看](docs/OpenMAIC.md) |
 | [OpenMediaVault](docs/OpenMediaVault.md) | [→ 查看](docs/OpenMediaVault.md) |
+| [OpenObserve](docs/OpenObserve.md) | [→ 查看](docs/OpenObserve.md) |
 | [OpenProject](docs/OpenProject.md) | [→ 查看](docs/OpenProject.md) |
 | [OpenResty](docs/OpenResty.md) | [→ 查看](docs/OpenResty.md) |
 | [OpenSMTPD](docs/OpenSMTPD.md) | [→ 查看](docs/OpenSMTPD.md) |
@@ -1084,9 +1088,11 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [Redash](docs/Redash.md) | [→ 查看](docs/Redash.md) |
 | [Redis](docs/Redis.md) | [→ 查看](docs/Redis.md) |
 | [Redmine](docs/Redmine.md) | [→ 查看](docs/Redmine.md) |
+| [Redpanda](docs/Redpanda.md) | [→ 查看](docs/Redpanda.md) |
 | [Request Tracker](docs/Request%20Tracker.md) | [→ 查看](docs/Request%20Tracker.md) |
 | [ResourceSpace](docs/ResourceSpace.md) | [→ 查看](docs/ResourceSpace.md) |
 | [Restic](docs/Restic.md) | [→ 查看](docs/Restic.md) |
+| [Restreamer](docs/Restreamer.md) | [→ 查看](docs/Restreamer.md) |
 | [RetroShare](docs/RetroShare.md) | [→ 查看](docs/RetroShare.md) |
 | [Review Board](docs/Review%20Board.md) | [→ 查看](docs/Review%20Board.md) |
 | [Revive Adserver](docs/Revive%20Adserver.md) | [→ 查看](docs/Revive%20Adserver.md) |
@@ -1215,6 +1221,7 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [Teampass](docs/Teampass.md) | [→ 查看](docs/Teampass.md) |
 | [Technitium DNS](docs/Technitium%20DNS.md) | [→ 查看](docs/Technitium%20DNS.md) |
 | [Tekton](docs/Tekton.md) | [→ 查看](docs/Tekton.md) |
+| [Telegraf](docs/Telegraf.md) | [→ 查看](docs/Telegraf.md) |
 | [Teleport](docs/Teleport.md) | [→ 查看](docs/Teleport.md) |
 | [Tempo](docs/Tempo.md) | [→ 查看](docs/Tempo.md) |
 | [Temporal](docs/Temporal.md) | [→ 查看](docs/Temporal.md) |
@@ -1284,6 +1291,7 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [WackoWiki](docs/WackoWiki.md) | [→ 查看](docs/WackoWiki.md) |
 | [Wakapi](docs/Wakapi.md) | [→ 查看](docs/Wakapi.md) |
 | [Wallos](docs/Wallos.md) | [→ 查看](docs/Wallos.md) |
+| [WarpStream](docs/WarpStream.md) | [→ 查看](docs/WarpStream.md) |
 | [Warpgate](docs/Warpgate.md) | [→ 查看](docs/Warpgate.md) |
 | [Wavelog](docs/Wavelog.md) | [→ 查看](docs/Wavelog.md) |
 | [Wazo](docs/Wazo.md) | [→ 查看](docs/Wazo.md) |
