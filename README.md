@@ -689,6 +689,7 @@ Quzuo（https://www.quzuo.net）是一个面向运维与开发者的技术文档
 | [HandBrake Web](docs/HandBrake%20Web.md) | [→ 查看](docs/HandBrake%20Web.md) |
 | [Haraka](docs/Haraka.md) | [→ 查看](docs/Haraka.md) |
 | [Harbor](docs/Harbor.md) | [→ 查看](docs/Harbor.md) |
+| [HashiCorp Vault](docs/HashiCorp%20Vault.md) | [→ 查看](docs/HashiCorp%20Vault.md) |
 | [Hasura](docs/Hasura.md) | [→ 查看](docs/Hasura.md) |
 | [Hatsu](docs/Hatsu.md) | [→ 查看](docs/Hatsu.md) |
 | [Havenask](docs/Havenask.md) | [→ 查看](docs/Havenask.md) |
